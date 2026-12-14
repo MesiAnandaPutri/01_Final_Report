@@ -1,0 +1,893 @@
+Origin,OriginCityName,OriginState,JumlahPenerbanganTerlambat,KodePenyebab,TotalMenitKeterlambatan,Penyebab,RataRata_Menit_PerPenerbanganTerlambat,RataRata_Menit_Total_Bandara
+PGD,"Punta Gorda, FL",FL,141,LateAircraft,2953.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),20.9,67.6
+PVD,"Providence, RI",RI,341,LateAircraft,13761.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),40.4,98.3
+MDT,"Harrisburg, PA",PA,150,LateAircraft,5651.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),37.7,112.1
+CVG,"Cincinnati, OH",KY,700,LateAircraft,22608.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),32.3,86.3
+SYR,"Syracuse, NY",NY,247,LateAircraft,7746.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),31.4,98.0
+ICT,"Wichita, KS",KS,193,LateAircraft,5466.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),28.3,93.3
+LAS,"Las Vegas, NV",NV,4281,LateAircraft,117999.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),27.6,63.3
+BUR,"Burbank, CA",CA,534,LateAircraft,14814.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),27.7,63.8
+BGR,"Bangor, ME",ME,153,LateAircraft,6490.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),42.4,153.7
+PHL,"Philadelphia, PA",PA,3189,LateAircraft,124057.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),38.9,93.6
+MKE,"Milwaukee, WI",WI,626,LateAircraft,18502.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),29.6,82.4
+MCO,"Orlando, FL",FL,4046,LateAircraft,155987.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),38.6,82.8
+AVP,"Scranton/Wilkes-Barre, PA",PA,38,LateAircraft,2087.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),54.9,101.2
+ORF,"Norfolk, VA",VA,555,LateAircraft,21496.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),38.7,103.1
+BUF,"Buffalo, NY",NY,517,LateAircraft,19874.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),38.4,86.8
+TPA,"Tampa, FL",FL,1671,LateAircraft,67599.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),40.5,79.9
+ROC,"Rochester, NY",NY,244,LateAircraft,9684.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),39.7,81.6
+CLE,"Cleveland, OH",OH,809,LateAircraft,28246.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),34.9,90.4
+AMA,"Amarillo, TX",TX,85,LateAircraft,3062.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),36.0,84.1
+BDL,"Hartford, CT",CT,468,LateAircraft,17110.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),36.6,95.5
+MHT,"Manchester, NH",NH,121,LateAircraft,5836.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),48.2,114.8
+FCA,"Kalispell, MT",MT,88,LateAircraft,2467.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),28.0,103.5
+GJT,"Grand Junction, CO",CO,91,LateAircraft,2147.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),23.6,86.0
+STS,"Santa Rosa, CA",CA,131,LateAircraft,3457.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),26.4,54.2
+RNO,"Reno, NV",NV,498,LateAircraft,15040.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),30.2,63.8
+BTR,"Baton Rouge, LA",LA,75,LateAircraft,2734.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),36.5,139.1
+COU,"Columbia, MO",MO,60,LateAircraft,1755.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),29.2,81.6
+GNV,"Gainesville, FL",FL,40,LateAircraft,925.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),23.1,99.9
+MOB,"Mobile, AL",AL,42,LateAircraft,1914.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),45.6,83.8
+ORH,"Worcester, MA",MA,30,LateAircraft,1451.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),48.4,128.4
+RDD,"Redding, CA",CA,39,LateAircraft,531.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),13.6,87.4
+CHO,"Charlottesville, VA",VA,32,LateAircraft,990.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),30.9,175.3
+LAN,"Lansing, MI",MI,38,LateAircraft,566.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),14.9,147.8
+AZA,"Phoenix, AZ",AZ,117,LateAircraft,1167.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),10.0,74.5
+PVU,"Provo, UT",UT,35,LateAircraft,771.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),22.0,90.8
+CAK,"Akron, OH",OH,121,LateAircraft,4449.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),36.8,96.2
+BLV,"Belleville, IL",IL,70,LateAircraft,4515.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),64.5,141.6
+MYR,"Myrtle Beach, SC",SC,388,LateAircraft,19553.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),50.4,104.5
+OKC,"Oklahoma City, OK",OK,474,LateAircraft,17040.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),35.9,83.9
+SHV,"Shreveport, LA",LA,157,LateAircraft,2897.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),18.5,110.7
+BNA,"Nashville, TN",TN,3529,LateAircraft,110404.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),31.3,65.2
+HSV,"Huntsville, AL",AL,149,LateAircraft,5801.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),38.9,95.8
+PDX,"Portland, OR",OR,1365,LateAircraft,30546.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),22.4,61.2
+SAV,"Savannah, GA",GA,468,LateAircraft,16462.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),35.2,86.9
+CID,"Cedar Rapids/Iowa City, IA",IA,155,LateAircraft,5711.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),36.8,103.0
+FSD,"Sioux Falls, SD",SD,128,LateAircraft,3742.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),29.2,114.4
+DSM,"Des Moines, IA",IA,339,LateAircraft,12757.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),37.6,109.4
+DFW,"Dallas/Fort Worth, TX",TX,9492,LateAircraft,409423.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),43.1,80.7
+ATL,"Atlanta, GA",GA,9117,LateAircraft,263191.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),28.9,78.8
+ORD,"Chicago, IL",IL,9004,LateAircraft,343658.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),38.2,84.8
+STL,"St. Louis, MO",MO,1594,LateAircraft,50913.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),31.9,66.7
+CHS,"Charleston, SC",SC,589,LateAircraft,27390.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),46.5,101.7
+ACV,"Arcata/Eureka, CA",CA,104,LateAircraft,1550.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),14.9,62.9
+PSC,"Pasco/Kennewick/Richland, WA",WA,88,LateAircraft,639.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),7.3,72.6
+OTH,"North Bend/Coos Bay, OR",OR,37,LateAircraft,764.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),20.6,55.3
+EGE,"Eagle, CO",CO,46,LateAircraft,2304.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),50.1,151.0
+MFR,"Medford, OR",OR,121,LateAircraft,1396.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),11.5,83.2
+DRO,"Durango, CO",CO,94,LateAircraft,3536.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),37.6,100.7
+IDA,"Idaho Falls, ID",ID,119,LateAircraft,3296.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),27.7,89.7
+LGB,"Long Beach, CA",CA,194,LateAircraft,5288.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),27.3,47.7
+LBB,"Lubbock, TX",TX,102,LateAircraft,3728.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),36.5,80.7
+TUS,"Tucson, AZ",AZ,270,LateAircraft,7426.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),27.5,69.1
+SGU,"St. George, UT",UT,56,LateAircraft,1009.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),18.0,78.7
+SAF,"Santa Fe, NM",NM,89,LateAircraft,2635.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),29.6,88.6
+TLH,"Tallahassee, FL",FL,99,LateAircraft,5193.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),52.5,96.5
+SBA,"Santa Barbara, CA",CA,149,LateAircraft,2813.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),18.9,78.4
+BQN,"Aguadilla, PR",PR,57,LateAircraft,2901.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),50.9,64.8
+KTN,"Ketchikan, AK",AK,31,LateAircraft,724.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),23.4,43.2
+MGM,"Montgomery, AL",AL,63,LateAircraft,4159.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),66.0,132.0
+SGF,"Springfield, MO",MO,186,LateAircraft,7953.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),42.8,81.4
+AUS,"Austin, TX",TX,2423,LateAircraft,70042.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),28.9,72.3
+BIL,"Billings, MT",MT,75,LateAircraft,2361.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),31.5,103.2
+VPS,"Valparaiso, FL",FL,397,LateAircraft,16639.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),41.9,91.5
+BOS,"Boston, MA",MA,3632,LateAircraft,126551.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),34.8,83.2
+PIT,"Pittsburgh, PA",PA,855,LateAircraft,26691.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),31.2,86.0
+TTN,"Trenton, NJ",NJ,37,LateAircraft,1118.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),30.2,139.4
+PBI,"West Palm Beach/Palm Beach, FL",FL,556,LateAircraft,22218.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),40.0,100.6
+DAY,"Dayton, OH",OH,145,LateAircraft,7565.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),52.2,125.6
+ELM,"Elmira/Corning, NY",NY,33,LateAircraft,876.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),26.5,114.8
+MLI,"Moline, IL",IL,67,LateAircraft,2607.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),38.9,108.3
+MSP,"Minneapolis, MN",MN,2400,LateAircraft,34639.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),14.4,68.1
+RSW,"Fort Myers, FL",FL,510,LateAircraft,17299.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),33.9,89.3
+SFO,"San Francisco, CA",CA,4604,LateAircraft,153870.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),33.4,66.0
+ABQ,"Albuquerque, NM",NM,483,LateAircraft,17370.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),36.0,80.9
+HYA,"Hyannis, MA",MA,41,LateAircraft,1158.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),28.2,81.8
+SAN,"San Diego, CA",CA,2927,LateAircraft,79647.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),27.2,57.8
+MTJ,"Montrose/Delta, CO",CO,37,LateAircraft,3019.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),81.6,148.0
+SJU,"San Juan, PR",PR,909,LateAircraft,43760.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),48.1,83.8
+SEA,"Seattle, WA",WA,4517,LateAircraft,73014.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),16.2,57.0
+ANC,"Anchorage, AK",AK,429,LateAircraft,12255.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),28.6,59.2
+KOA,"Kona, HI",HI,176,LateAircraft,4578.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),26.0,52.9
+GRI,"Grand Island, NE",NE,30,LateAircraft,1701.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),56.7,99.1
+BFL,"Bakersfield, CA",CA,48,LateAircraft,1162.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),24.2,70.1
+XWA,"Williston, ND",ND,49,LateAircraft,385.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),7.9,87.8
+ALB,"Albany, NY",NY,294,LateAircraft,10773.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),36.6,104.7
+RIC,"Richmond, VA",VA,463,LateAircraft,17006.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),36.7,88.6
+PIA,"Peoria, IL",IL,109,LateAircraft,5069.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),46.5,120.9
+TUL,"Tulsa, OK",OK,303,LateAircraft,10750.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),35.5,78.2
+OMA,"Omaha, NE",NE,503,LateAircraft,18416.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),36.6,87.4
+MDW,"Chicago, IL",IL,2180,LateAircraft,61882.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),28.4,61.2
+FLL,"Fort Lauderdale, FL",FL,2544,LateAircraft,83121.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),32.7,75.5
+MLB,"Melbourne, FL",FL,69,LateAircraft,3073.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),44.5,100.2
+JAX,"Jacksonville, FL",FL,750,LateAircraft,28679.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),38.2,93.2
+SRQ,"Sarasota/Bradenton, FL",FL,314,LateAircraft,12668.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),40.3,105.4
+GSO,"Greensboro/High Point, NC",NC,217,LateAircraft,8285.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),38.2,98.8
+DCA,"Washington, DC",VA,4076,LateAircraft,169692.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),41.6,89.4
+IAH,"Houston, TX",TX,2791,LateAircraft,80409.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),28.8,75.8
+JFK,"New York, NY",NY,2734,LateAircraft,104701.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),38.3,96.0
+ASE,"Aspen, CO",CO,249,LateAircraft,9861.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),39.6,113.0
+ECP,"Panama City, FL",FL,325,LateAircraft,11789.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),36.3,84.9
+FAI,"Fairbanks, AK",AK,89,LateAircraft,3660.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),41.1,94.8
+CRP,"Corpus Christi, TX",TX,65,LateAircraft,1249.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),19.2,84.2
+RST,"Rochester, MN",MN,30,LateAircraft,329.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),11.0,151.0
+CPR,"Casper, WY",WY,45,LateAircraft,2468.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),54.8,116.5
+MOT,"Minot, ND",ND,44,LateAircraft,1039.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),23.6,106.7
+GEG,"Spokane, WA",WA,381,LateAircraft,8408.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),22.1,67.9
+ABE,"Allentown/Bethlehem/Easton, PA",PA,104,LateAircraft,5813.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),55.9,135.1
+LCK,"Columbus, OH",OH,44,LateAircraft,1843.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),41.9,100.1
+ATW,"Appleton, WI",WI,112,LateAircraft,3888.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),34.7,107.1
+HTS,"Ashland, WV",WV,35,LateAircraft,1360.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),38.9,59.3
+GRR,"Grand Rapids, MI",MI,367,LateAircraft,14696.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),40.0,102.8
+MEM,"Memphis, TN",TN,563,LateAircraft,17318.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),30.8,73.7
+XNA,"Fayetteville, AR",AR,316,LateAircraft,11008.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),34.8,101.8
+GUF,"Gulf Shores, AL",AL,44,LateAircraft,2769.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),62.9,128.7
+AVL,"Asheville, NC",NC,264,LateAircraft,9724.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),36.8,102.5
+ROA,"Roanoke, VA",VA,75,LateAircraft,3632.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),48.4,94.0
+PHX,"Phoenix, AZ",AZ,4765,LateAircraft,160444.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),33.7,68.7
+SLC,"Salt Lake City, UT",UT,2113,LateAircraft,35060.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),16.6,67.7
+CLT,"Charlotte, NC",NC,5471,LateAircraft,223440.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),40.8,81.6
+IAD,"Washington, DC",VA,1334,LateAircraft,42578.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),31.9,96.8
+LAX,"Los Angeles, CA",CA,4500,LateAircraft,122122.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),27.1,67.3
+SBP,"San Luis Obispo, CA",CA,110,LateAircraft,1197.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),10.9,104.9
+CMH,"Columbus, OH",OH,738,LateAircraft,22674.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),30.7,86.6
+RDU,"Raleigh/Durham, NC",NC,1286,LateAircraft,59331.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),46.1,103.3
+FAT,"Fresno, CA",CA,283,LateAircraft,7286.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),25.7,71.9
+SUN,"Sun Valley/Hailey/Ketchum, ID",ID,59,LateAircraft,64.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),1.1,86.2
+MSY,"New Orleans, LA",LA,1133,LateAircraft,41971.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),37.0,80.2
+JAC,"Jackson, WY",WY,261,LateAircraft,12888.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),49.4,111.2
+BTV,"Burlington, VT",VT,173,LateAircraft,6357.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),36.7,95.7
+HHH,"Hilton Head, SC",SC,61,LateAircraft,2219.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),36.4,157.1
+BZN,"Bozeman, MT",MT,349,LateAircraft,9247.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),26.5,77.0
+DAL,"Dallas, TX",TX,2167,LateAircraft,56885.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),26.3,54.3
+JNU,"Juneau, AK",AK,71,LateAircraft,1716.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),24.2,49.1
+CRW,"Charleston/Dunbar, WV",WV,71,LateAircraft,2806.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),39.5,97.2
+LFT,"Lafayette, LA",LA,42,LateAircraft,3143.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),74.8,151.1
+ABI,"Abilene, TX",TX,44,LateAircraft,775.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),17.6,113.1
+COS,"Colorado Springs, CO",CO,276,LateAircraft,6558.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),23.8,78.6
+SBN,"South Bend, IN",IN,171,LateAircraft,3736.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),21.8,109.4
+TYS,"Knoxville, TN",TN,348,LateAircraft,15005.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),43.1,102.7
+DEN,"Denver, CO",CO,8841,LateAircraft,305713.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),34.6,72.7
+GSP,"Greer, SC",SC,333,LateAircraft,13230.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),39.7,82.0
+CKB,"Clarksburg/Fairmont, WV",WV,34,LateAircraft,1422.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),41.8,110.6
+TRI,"Bristol/Johnson City/Kingsport, TN",TN,46,LateAircraft,2348.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),51.0,134.7
+ACY,"Atlantic City, NJ",NJ,34,LateAircraft,1811.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),53.3,151.3
+MFE,"Mission/McAllen/Edinburg, TX",TX,85,LateAircraft,5826.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),68.5,136.6
+SAT,"San Antonio, TX",TX,777,LateAircraft,27556.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),35.5,74.4
+MSO,"Missoula, MT",MT,121,LateAircraft,2186.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),18.1,80.8
+ILM,"Wilmington, NC",NC,194,LateAircraft,7119.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),36.7,116.2
+MIA,"Miami, FL",FL,3260,LateAircraft,112999.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),34.7,82.0
+MVY,"Martha's Vineyard, MA",MA,88,LateAircraft,2845.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),32.3,98.7
+ELP,"El Paso, TX",TX,339,LateAircraft,13712.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),40.4,85.9
+EWR,"Newark, NJ",NJ,2664,LateAircraft,110137.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),41.3,107.4
+HNL,"Honolulu, HI",HI,847,LateAircraft,16866.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),19.9,53.0
+OAK,"Oakland, CA",CA,693,LateAircraft,15835.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),22.8,49.7
+BLI,"Bellingham, WA",WA,37,LateAircraft,597.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),16.1,53.2
+MAF,"Midland/Odessa, TX",TX,149,LateAircraft,4815.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),32.3,89.9
+GRK,"Killeen, TX",TX,31,LateAircraft,1227.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),39.6,66.0
+MQT,"Marquette, MI",MI,31,LateAircraft,364.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),11.7,142.0
+GRB,"Green Bay, WI",WI,41,LateAircraft,542.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),13.2,107.7
+ITO,"Hilo, HI",HI,96,LateAircraft,2643.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),27.5,36.5
+FNT,"Flint, MI",MI,57,LateAircraft,910.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),16.0,171.5
+MCI,"Kansas City, MO",MO,983,LateAircraft,31685.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),32.2,72.9
+FWA,"Fort Wayne, IN",IN,110,LateAircraft,3545.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),32.2,108.4
+PIE,"St. Petersburg, FL",FL,269,LateAircraft,9634.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),35.8,88.8
+IND,"Indianapolis, IN",IN,813,LateAircraft,28586.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),35.2,84.7
+USA,"Concord, NC",NC,39,LateAircraft,2574.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),66.0,96.0
+EYW,"Key West, FL",FL,169,LateAircraft,7623.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),45.1,115.8
+SWF,"Newburgh/Poughkeepsie, NY",NY,32,LateAircraft,1070.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),33.4,109.4
+CHA,"Chattanooga, TN",TN,126,LateAircraft,6205.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),49.2,102.8
+HOU,"Houston, TX",TX,1443,LateAircraft,36111.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),25.0,58.0
+FAR,"Fargo, ND",ND,102,LateAircraft,2671.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),26.2,91.5
+BOI,"Boise, ID",ID,442,LateAircraft,8338.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),18.9,63.3
+PWM,"Portland, ME",ME,289,LateAircraft,9631.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),33.3,106.6
+DTW,"Detroit, MI",MI,2650,LateAircraft,48237.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),18.2,77.8
+ACK,"Nantucket, MA",MA,157,LateAircraft,6645.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),42.3,109.7
+EUG,"Eugene, OR",OR,202,LateAircraft,3937.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),19.5,76.6
+PSP,"Palm Springs, CA",CA,176,LateAircraft,4451.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),25.3,72.5
+LIH,"Lihue, HI",HI,191,LateAircraft,4484.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),23.5,47.6
+RDM,"Bend/Redmond, OR",OR,161,LateAircraft,1953.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),12.1,66.3
+HRL,"Harlingen/San Benito, TX",TX,79,LateAircraft,2385.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),30.2,89.8
+JAN,"Jackson/Vicksburg, MS",MS,111,LateAircraft,4609.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),41.5,89.5
+GPT,"Gulfport/Biloxi, MS",MS,49,LateAircraft,2055.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),41.9,93.4
+DAB,"Daytona Beach, FL",FL,83,LateAircraft,4141.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),49.9,101.6
+MBS,"Saginaw/Bay City/Midland, MI",MI,40,LateAircraft,853.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),21.3,110.4
+DLH,"Duluth, MN",MN,55,LateAircraft,1926.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),35.0,96.8
+COD,"Cody, WY",WY,35,LateAircraft,752.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),21.5,62.3
+AZO,"Kalamazoo, MI",MI,35,LateAircraft,499.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),14.3,85.8
+ROW,"Roswell, NM",NM,36,LateAircraft,1029.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),28.6,66.9
+SNA,"Santa Ana, CA",CA,958,LateAircraft,25421.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),26.5,72.4
+SFB,"Sanford, FL",FL,379,LateAircraft,10675.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),28.2,101.7
+LEX,"Lexington, KY",KY,208,LateAircraft,8095.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),38.9,95.8
+SDF,"Louisville, KY",KY,426,LateAircraft,15758.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),37.0,76.1
+LIT,"Little Rock, AR",AR,258,LateAircraft,9319.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),36.1,79.8
+TVC,"Traverse City, MI",MI,217,LateAircraft,6524.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),30.1,76.0
+SJC,"San Jose, CA",CA,899,LateAircraft,23113.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),25.7,53.2
+LGA,"New York, NY",NY,3050,LateAircraft,115745.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),37.9,97.6
+MSN,"Madison, WI",WI,286,LateAircraft,10884.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),38.1,117.7
+BWI,"Baltimore, MD",MD,2459,LateAircraft,72683.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),29.6,71.6
+CLD,"Carlsbad, CA",CA,95,LateAircraft,1519.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),16.0,63.3
+ONT,"Ontario, CA",CA,518,LateAircraft,14749.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),28.5,74.5
+SMF,"Sacramento, CA",CA,1062,LateAircraft,28003.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),26.4,61.9
+RAP,"Rapid City, SD",SD,155,LateAircraft,4236.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),27.3,86.4
+OGG,"Kahului, HI",HI,314,LateAircraft,11895.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),37.9,73.0
+MRY,"Monterey, CA",CA,112,LateAircraft,1618.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),14.4,84.0
+PNS,"Pensacola, FL",FL,381,LateAircraft,16040.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),42.1,91.8
+BHM,"Birmingham, AL",AL,380,LateAircraft,17306.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),45.5,98.6
+ISP,"Islip, NY",NY,116,LateAircraft,3660.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),31.6,93.0
+BIS,"Bismarck/Mandan, ND",ND,52,LateAircraft,1485.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),28.6,89.1
+CAE,"Columbia, SC",SC,119,LateAircraft,5699.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),47.9,133.1
+HPN,"White Plains, NY",NY,248,LateAircraft,14259.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),57.5,133.9
+STT,"Charlotte Amalie, VI",VI,97,LateAircraft,4298.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),44.3,84.4
+LNK,"Lincoln, NE",NE,72,LateAircraft,2087.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),29.0,98.9
+FLG,"Flagstaff, AZ",AZ,36,LateAircraft,4408.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),122.4,189.7
+PGD,"Punta Gorda, FL",FL,141,Carrier,2732.0,Maskapai (Carrier),19.4,67.6
+PVD,"Providence, RI",RI,341,Carrier,10681.0,Maskapai (Carrier),31.3,98.3
+MDT,"Harrisburg, PA",PA,150,Carrier,7011.0,Maskapai (Carrier),46.7,112.1
+CVG,"Cincinnati, OH",KY,700,Carrier,21377.0,Maskapai (Carrier),30.5,86.3
+SYR,"Syracuse, NY",NY,247,Carrier,11652.0,Maskapai (Carrier),47.2,98.0
+ICT,"Wichita, KS",KS,193,Carrier,5979.0,Maskapai (Carrier),31.0,93.3
+LAS,"Las Vegas, NV",NV,4281,Carrier,100670.0,Maskapai (Carrier),23.5,63.3
+BUR,"Burbank, CA",CA,534,Carrier,8590.0,Maskapai (Carrier),16.1,63.8
+BGR,"Bangor, ME",ME,153,Carrier,10199.0,Maskapai (Carrier),66.7,153.7
+PHL,"Philadelphia, PA",PA,3189,Carrier,78091.0,Maskapai (Carrier),24.5,93.6
+MKE,"Milwaukee, WI",WI,626,Carrier,20663.0,Maskapai (Carrier),33.0,82.4
+MCO,"Orlando, FL",FL,4046,Carrier,78037.0,Maskapai (Carrier),19.3,82.8
+AVP,"Scranton/Wilkes-Barre, PA",PA,38,Carrier,1442.0,Maskapai (Carrier),37.9,101.2
+ORF,"Norfolk, VA",VA,555,Carrier,21809.0,Maskapai (Carrier),39.3,103.1
+BUF,"Buffalo, NY",NY,517,Carrier,15992.0,Maskapai (Carrier),30.9,86.8
+TPA,"Tampa, FL",FL,1671,Carrier,32107.0,Maskapai (Carrier),19.2,79.9
+ROC,"Rochester, NY",NY,244,Carrier,4999.0,Maskapai (Carrier),20.5,81.6
+CLE,"Cleveland, OH",OH,809,Carrier,18810.0,Maskapai (Carrier),23.3,90.4
+AMA,"Amarillo, TX",TX,85,Carrier,1744.0,Maskapai (Carrier),20.5,84.1
+BDL,"Hartford, CT",CT,468,Carrier,9467.0,Maskapai (Carrier),20.2,95.5
+MHT,"Manchester, NH",NH,121,Carrier,3965.0,Maskapai (Carrier),32.8,114.8
+FCA,"Kalispell, MT",MT,88,Carrier,4778.0,Maskapai (Carrier),54.3,103.5
+GJT,"Grand Junction, CO",CO,91,Carrier,3151.0,Maskapai (Carrier),34.6,86.0
+STS,"Santa Rosa, CA",CA,131,Carrier,2473.0,Maskapai (Carrier),18.9,54.2
+RNO,"Reno, NV",NV,498,Carrier,6912.0,Maskapai (Carrier),13.9,63.8
+BTR,"Baton Rouge, LA",LA,75,Carrier,6320.0,Maskapai (Carrier),84.3,139.1
+COU,"Columbia, MO",MO,60,Carrier,1386.0,Maskapai (Carrier),23.1,81.6
+GNV,"Gainesville, FL",FL,40,Carrier,2191.0,Maskapai (Carrier),54.8,99.9
+MOB,"Mobile, AL",AL,42,Carrier,1010.0,Maskapai (Carrier),24.0,83.8
+ORH,"Worcester, MA",MA,30,Carrier,1909.0,Maskapai (Carrier),63.6,128.4
+RDD,"Redding, CA",CA,39,Carrier,1125.0,Maskapai (Carrier),28.8,87.4
+CHO,"Charlottesville, VA",VA,32,Carrier,1834.0,Maskapai (Carrier),57.3,175.3
+LAN,"Lansing, MI",MI,38,Carrier,2836.0,Maskapai (Carrier),74.6,147.8
+AZA,"Phoenix, AZ",AZ,117,Carrier,6244.0,Maskapai (Carrier),53.4,74.5
+PVU,"Provo, UT",UT,35,Carrier,2029.0,Maskapai (Carrier),58.0,90.8
+CAK,"Akron, OH",OH,121,Carrier,5774.0,Maskapai (Carrier),47.7,96.2
+BLV,"Belleville, IL",IL,70,Carrier,3463.0,Maskapai (Carrier),49.5,141.6
+MYR,"Myrtle Beach, SC",SC,388,Carrier,13044.0,Maskapai (Carrier),33.6,104.5
+OKC,"Oklahoma City, OK",OK,474,Carrier,10179.0,Maskapai (Carrier),21.5,83.9
+SHV,"Shreveport, LA",LA,157,Carrier,10599.0,Maskapai (Carrier),67.5,110.7
+BNA,"Nashville, TN",TN,3529,Carrier,71430.0,Maskapai (Carrier),20.2,65.2
+HSV,"Huntsville, AL",AL,149,Carrier,5223.0,Maskapai (Carrier),35.1,95.8
+PDX,"Portland, OR",OR,1365,Carrier,29629.0,Maskapai (Carrier),21.7,61.2
+SAV,"Savannah, GA",GA,468,Carrier,14240.0,Maskapai (Carrier),30.4,86.9
+CID,"Cedar Rapids/Iowa City, IA",IA,155,Carrier,5809.0,Maskapai (Carrier),37.5,103.0
+FSD,"Sioux Falls, SD",SD,128,Carrier,8486.0,Maskapai (Carrier),66.3,114.4
+DSM,"Des Moines, IA",IA,339,Carrier,13147.0,Maskapai (Carrier),38.8,109.4
+DFW,"Dallas/Fort Worth, TX",TX,9492,Carrier,219566.0,Maskapai (Carrier),23.1,80.7
+ATL,"Atlanta, GA",GA,9117,Carrier,268065.0,Maskapai (Carrier),29.4,78.8
+ORD,"Chicago, IL",IL,9004,Carrier,211623.0,Maskapai (Carrier),23.5,84.8
+STL,"St. Louis, MO",MO,1594,Carrier,29434.0,Maskapai (Carrier),18.5,66.7
+CHS,"Charleston, SC",SC,589,Carrier,11866.0,Maskapai (Carrier),20.1,101.7
+ACV,"Arcata/Eureka, CA",CA,104,Carrier,1547.0,Maskapai (Carrier),14.9,62.9
+PSC,"Pasco/Kennewick/Richland, WA",WA,88,Carrier,4104.0,Maskapai (Carrier),46.6,72.6
+OTH,"North Bend/Coos Bay, OR",OR,37,Carrier,250.0,Maskapai (Carrier),6.8,55.3
+EGE,"Eagle, CO",CO,46,Carrier,3559.0,Maskapai (Carrier),77.4,151.0
+MFR,"Medford, OR",OR,121,Carrier,4548.0,Maskapai (Carrier),37.6,83.2
+DRO,"Durango, CO",CO,94,Carrier,4028.0,Maskapai (Carrier),42.9,100.7
+IDA,"Idaho Falls, ID",ID,119,Carrier,1894.0,Maskapai (Carrier),15.9,89.7
+LGB,"Long Beach, CA",CA,194,Carrier,2485.0,Maskapai (Carrier),12.8,47.7
+LBB,"Lubbock, TX",TX,102,Carrier,2818.0,Maskapai (Carrier),27.6,80.7
+TUS,"Tucson, AZ",AZ,270,Carrier,4502.0,Maskapai (Carrier),16.7,69.1
+SGU,"St. George, UT",UT,56,Carrier,2733.0,Maskapai (Carrier),48.8,78.7
+SAF,"Santa Fe, NM",NM,89,Carrier,2817.0,Maskapai (Carrier),31.7,88.6
+TLH,"Tallahassee, FL",FL,99,Carrier,2491.0,Maskapai (Carrier),25.2,96.5
+SBA,"Santa Barbara, CA",CA,149,Carrier,3624.0,Maskapai (Carrier),24.3,78.4
+BQN,"Aguadilla, PR",PR,57,Carrier,622.0,Maskapai (Carrier),10.9,64.8
+KTN,"Ketchikan, AK",AK,31,Carrier,348.0,Maskapai (Carrier),11.2,43.2
+MGM,"Montgomery, AL",AL,63,Carrier,1955.0,Maskapai (Carrier),31.0,132.0
+SGF,"Springfield, MO",MO,186,Carrier,3118.0,Maskapai (Carrier),16.8,81.4
+AUS,"Austin, TX",TX,2423,Carrier,63229.0,Maskapai (Carrier),26.1,72.3
+BIL,"Billings, MT",MT,75,Carrier,2951.0,Maskapai (Carrier),39.3,103.2
+VPS,"Valparaiso, FL",FL,397,Carrier,12447.0,Maskapai (Carrier),31.4,91.5
+BOS,"Boston, MA",MA,3632,Carrier,90715.0,Maskapai (Carrier),25.0,83.2
+PIT,"Pittsburgh, PA",PA,855,Carrier,24037.0,Maskapai (Carrier),28.1,86.0
+TTN,"Trenton, NJ",NJ,37,Carrier,1762.0,Maskapai (Carrier),47.6,139.4
+PBI,"West Palm Beach/Palm Beach, FL",FL,556,Carrier,16592.0,Maskapai (Carrier),29.8,100.6
+DAY,"Dayton, OH",OH,145,Carrier,6989.0,Maskapai (Carrier),48.2,125.6
+ELM,"Elmira/Corning, NY",NY,33,Carrier,1416.0,Maskapai (Carrier),42.9,114.8
+MLI,"Moline, IL",IL,67,Carrier,3309.0,Maskapai (Carrier),49.4,108.3
+MSP,"Minneapolis, MN",MN,2400,Carrier,85137.0,Maskapai (Carrier),35.5,68.1
+RSW,"Fort Myers, FL",FL,510,Carrier,13912.0,Maskapai (Carrier),27.3,89.3
+SFO,"San Francisco, CA",CA,4604,Carrier,71125.0,Maskapai (Carrier),15.4,66.0
+ABQ,"Albuquerque, NM",NM,483,Carrier,13599.0,Maskapai (Carrier),28.2,80.9
+HYA,"Hyannis, MA",MA,41,Carrier,596.0,Maskapai (Carrier),14.5,81.8
+SAN,"San Diego, CA",CA,2927,Carrier,45476.0,Maskapai (Carrier),15.5,57.8
+MTJ,"Montrose/Delta, CO",CO,37,Carrier,1358.0,Maskapai (Carrier),36.7,148.0
+SJU,"San Juan, PR",PR,909,Carrier,24871.0,Maskapai (Carrier),27.4,83.8
+SEA,"Seattle, WA",WA,4517,Carrier,104341.0,Maskapai (Carrier),23.1,57.0
+ANC,"Anchorage, AK",AK,429,Carrier,10485.0,Maskapai (Carrier),24.4,59.2
+KOA,"Kona, HI",HI,176,Carrier,3728.0,Maskapai (Carrier),21.2,52.9
+GRI,"Grand Island, NE",NE,30,Carrier,584.0,Maskapai (Carrier),19.5,99.1
+BFL,"Bakersfield, CA",CA,48,Carrier,1480.0,Maskapai (Carrier),30.8,70.1
+XWA,"Williston, ND",ND,49,Carrier,1589.0,Maskapai (Carrier),32.4,87.8
+ALB,"Albany, NY",NY,294,Carrier,13372.0,Maskapai (Carrier),45.5,104.7
+RIC,"Richmond, VA",VA,463,Carrier,13595.0,Maskapai (Carrier),29.4,88.6
+PIA,"Peoria, IL",IL,109,Carrier,4997.0,Maskapai (Carrier),45.8,120.9
+TUL,"Tulsa, OK",OK,303,Carrier,6857.0,Maskapai (Carrier),22.6,78.2
+OMA,"Omaha, NE",NE,503,Carrier,14778.0,Maskapai (Carrier),29.4,87.4
+MDW,"Chicago, IL",IL,2180,Carrier,43965.0,Maskapai (Carrier),20.2,61.2
+FLL,"Fort Lauderdale, FL",FL,2544,Carrier,51126.0,Maskapai (Carrier),20.1,75.5
+MLB,"Melbourne, FL",FL,69,Carrier,1978.0,Maskapai (Carrier),28.7,100.2
+JAX,"Jacksonville, FL",FL,750,Carrier,19625.0,Maskapai (Carrier),26.2,93.2
+SRQ,"Sarasota/Bradenton, FL",FL,314,Carrier,12653.0,Maskapai (Carrier),40.3,105.4
+GSO,"Greensboro/High Point, NC",NC,217,Carrier,6169.0,Maskapai (Carrier),28.4,98.8
+DCA,"Washington, DC",VA,4076,Carrier,91221.0,Maskapai (Carrier),22.4,89.4
+IAH,"Houston, TX",TX,2791,Carrier,63818.0,Maskapai (Carrier),22.9,75.8
+JFK,"New York, NY",NY,2734,Carrier,75520.0,Maskapai (Carrier),27.6,96.0
+ASE,"Aspen, CO",CO,249,Carrier,4012.0,Maskapai (Carrier),16.1,113.0
+ECP,"Panama City, FL",FL,325,Carrier,9786.0,Maskapai (Carrier),30.1,84.9
+FAI,"Fairbanks, AK",AK,89,Carrier,4189.0,Maskapai (Carrier),47.1,94.8
+CRP,"Corpus Christi, TX",TX,65,Carrier,2077.0,Maskapai (Carrier),32.0,84.2
+RST,"Rochester, MN",MN,30,Carrier,2677.0,Maskapai (Carrier),89.2,151.0
+CPR,"Casper, WY",WY,45,Carrier,1749.0,Maskapai (Carrier),38.9,116.5
+MOT,"Minot, ND",ND,44,Carrier,2970.0,Maskapai (Carrier),67.5,106.7
+GEG,"Spokane, WA",WA,381,Carrier,10259.0,Maskapai (Carrier),26.9,67.9
+ABE,"Allentown/Bethlehem/Easton, PA",PA,104,Carrier,5313.0,Maskapai (Carrier),51.1,135.1
+LCK,"Columbus, OH",OH,44,Carrier,2056.0,Maskapai (Carrier),46.7,100.1
+ATW,"Appleton, WI",WI,112,Carrier,3881.0,Maskapai (Carrier),34.7,107.1
+HTS,"Ashland, WV",WV,35,Carrier,296.0,Maskapai (Carrier),8.5,59.3
+GRR,"Grand Rapids, MI",MI,367,Carrier,14356.0,Maskapai (Carrier),39.1,102.8
+MEM,"Memphis, TN",TN,563,Carrier,12444.0,Maskapai (Carrier),22.1,73.7
+XNA,"Fayetteville, AR",AR,316,Carrier,11611.0,Maskapai (Carrier),36.7,101.8
+GUF,"Gulf Shores, AL",AL,44,Carrier,2490.0,Maskapai (Carrier),56.6,128.7
+AVL,"Asheville, NC",NC,264,Carrier,9625.0,Maskapai (Carrier),36.5,102.5
+ROA,"Roanoke, VA",VA,75,Carrier,2628.0,Maskapai (Carrier),35.0,94.0
+PHX,"Phoenix, AZ",AZ,4765,Carrier,103597.0,Maskapai (Carrier),21.7,68.7
+SLC,"Salt Lake City, UT",UT,2113,Carrier,67302.0,Maskapai (Carrier),31.9,67.7
+CLT,"Charlotte, NC",NC,5471,Carrier,130152.0,Maskapai (Carrier),23.8,81.6
+IAD,"Washington, DC",VA,1334,Carrier,32269.0,Maskapai (Carrier),24.2,96.8
+LAX,"Los Angeles, CA",CA,4500,Carrier,106259.0,Maskapai (Carrier),23.6,67.3
+SBP,"San Luis Obispo, CA",CA,110,Carrier,6682.0,Maskapai (Carrier),60.7,104.9
+CMH,"Columbus, OH",OH,738,Carrier,20679.0,Maskapai (Carrier),28.0,86.6
+RDU,"Raleigh/Durham, NC",NC,1286,Carrier,36014.0,Maskapai (Carrier),28.0,103.3
+FAT,"Fresno, CA",CA,283,Carrier,7492.0,Maskapai (Carrier),26.5,71.9
+SUN,"Sun Valley/Hailey/Ketchum, ID",ID,59,Carrier,2794.0,Maskapai (Carrier),47.4,86.2
+MSY,"New Orleans, LA",LA,1133,Carrier,27468.0,Maskapai (Carrier),24.2,80.2
+JAC,"Jackson, WY",WY,261,Carrier,10067.0,Maskapai (Carrier),38.6,111.2
+BTV,"Burlington, VT",VT,173,Carrier,4883.0,Maskapai (Carrier),28.2,95.7
+HHH,"Hilton Head, SC",SC,61,Carrier,2698.0,Maskapai (Carrier),44.2,157.1
+BZN,"Bozeman, MT",MT,349,Carrier,4623.0,Maskapai (Carrier),13.2,77.0
+DAL,"Dallas, TX",TX,2167,Carrier,42614.0,Maskapai (Carrier),19.7,54.3
+JNU,"Juneau, AK",AK,71,Carrier,1252.0,Maskapai (Carrier),17.6,49.1
+CRW,"Charleston/Dunbar, WV",WV,71,Carrier,3137.0,Maskapai (Carrier),44.2,97.2
+LFT,"Lafayette, LA",LA,42,Carrier,2397.0,Maskapai (Carrier),57.1,151.1
+ABI,"Abilene, TX",TX,44,Carrier,2933.0,Maskapai (Carrier),66.7,113.1
+COS,"Colorado Springs, CO",CO,276,Carrier,8355.0,Maskapai (Carrier),30.3,78.6
+SBN,"South Bend, IN",IN,171,Carrier,9911.0,Maskapai (Carrier),58.0,109.4
+TYS,"Knoxville, TN",TN,348,Carrier,9812.0,Maskapai (Carrier),28.2,102.7
+DEN,"Denver, CO",CO,8841,Carrier,194960.0,Maskapai (Carrier),22.1,72.7
+GSP,"Greer, SC",SC,333,Carrier,7429.0,Maskapai (Carrier),22.3,82.0
+CKB,"Clarksburg/Fairmont, WV",WV,34,Carrier,1496.0,Maskapai (Carrier),44.0,110.6
+TRI,"Bristol/Johnson City/Kingsport, TN",TN,46,Carrier,2719.0,Maskapai (Carrier),59.1,134.7
+ACY,"Atlantic City, NJ",NJ,34,Carrier,2099.0,Maskapai (Carrier),61.7,151.3
+MFE,"Mission/McAllen/Edinburg, TX",TX,85,Carrier,3967.0,Maskapai (Carrier),46.7,136.6
+SAT,"San Antonio, TX",TX,777,Carrier,15655.0,Maskapai (Carrier),20.1,74.4
+MSO,"Missoula, MT",MT,121,Carrier,4021.0,Maskapai (Carrier),33.2,80.8
+ILM,"Wilmington, NC",NC,194,Carrier,7401.0,Maskapai (Carrier),38.1,116.2
+MIA,"Miami, FL",FL,3260,Carrier,64554.0,Maskapai (Carrier),19.8,82.0
+MVY,"Martha's Vineyard, MA",MA,88,Carrier,1858.0,Maskapai (Carrier),21.1,98.7
+ELP,"El Paso, TX",TX,339,Carrier,9369.0,Maskapai (Carrier),27.6,85.9
+EWR,"Newark, NJ",NJ,2664,Carrier,76483.0,Maskapai (Carrier),28.7,107.4
+HNL,"Honolulu, HI",HI,847,Carrier,20406.0,Maskapai (Carrier),24.1,53.0
+OAK,"Oakland, CA",CA,693,Carrier,13177.0,Maskapai (Carrier),19.0,49.7
+BLI,"Bellingham, WA",WA,37,Carrier,981.0,Maskapai (Carrier),26.5,53.2
+MAF,"Midland/Odessa, TX",TX,149,Carrier,5086.0,Maskapai (Carrier),34.1,89.9
+GRK,"Killeen, TX",TX,31,Carrier,433.0,Maskapai (Carrier),14.0,66.0
+MQT,"Marquette, MI",MI,31,Carrier,3212.0,Maskapai (Carrier),103.6,142.0
+GRB,"Green Bay, WI",WI,41,Carrier,1878.0,Maskapai (Carrier),45.8,107.7
+ITO,"Hilo, HI",HI,96,Carrier,472.0,Maskapai (Carrier),4.9,36.5
+FNT,"Flint, MI",MI,57,Carrier,6752.0,Maskapai (Carrier),118.5,171.5
+MCI,"Kansas City, MO",MO,983,Carrier,21368.0,Maskapai (Carrier),21.7,72.9
+FWA,"Fort Wayne, IN",IN,110,Carrier,6116.0,Maskapai (Carrier),55.6,108.4
+PIE,"St. Petersburg, FL",FL,269,Carrier,4151.0,Maskapai (Carrier),15.4,88.8
+IND,"Indianapolis, IN",IN,813,Carrier,18827.0,Maskapai (Carrier),23.2,84.7
+USA,"Concord, NC",NC,39,Carrier,508.0,Maskapai (Carrier),13.0,96.0
+EYW,"Key West, FL",FL,169,Carrier,4785.0,Maskapai (Carrier),28.3,115.8
+SWF,"Newburgh/Poughkeepsie, NY",NY,32,Carrier,1230.0,Maskapai (Carrier),38.4,109.4
+CHA,"Chattanooga, TN",TN,126,Carrier,4310.0,Maskapai (Carrier),34.2,102.8
+HOU,"Houston, TX",TX,1443,Carrier,29174.0,Maskapai (Carrier),20.2,58.0
+FAR,"Fargo, ND",ND,102,Carrier,2794.0,Maskapai (Carrier),27.4,91.5
+BOI,"Boise, ID",ID,442,Carrier,8318.0,Maskapai (Carrier),18.8,63.3
+PWM,"Portland, ME",ME,289,Carrier,9905.0,Maskapai (Carrier),34.3,106.6
+DTW,"Detroit, MI",MI,2650,Carrier,106137.0,Maskapai (Carrier),40.1,77.8
+ACK,"Nantucket, MA",MA,157,Carrier,2470.0,Maskapai (Carrier),15.7,109.7
+EUG,"Eugene, OR",OR,202,Carrier,5616.0,Maskapai (Carrier),27.8,76.6
+PSP,"Palm Springs, CA",CA,176,Carrier,3886.0,Maskapai (Carrier),22.1,72.5
+LIH,"Lihue, HI",HI,191,Carrier,3613.0,Maskapai (Carrier),18.9,47.6
+RDM,"Bend/Redmond, OR",OR,161,Carrier,3007.0,Maskapai (Carrier),18.7,66.3
+HRL,"Harlingen/San Benito, TX",TX,79,Carrier,3647.0,Maskapai (Carrier),46.2,89.8
+JAN,"Jackson/Vicksburg, MS",MS,111,Carrier,3127.0,Maskapai (Carrier),28.2,89.5
+GPT,"Gulfport/Biloxi, MS",MS,49,Carrier,1447.0,Maskapai (Carrier),29.5,93.4
+DAB,"Daytona Beach, FL",FL,83,Carrier,1850.0,Maskapai (Carrier),22.3,101.6
+MBS,"Saginaw/Bay City/Midland, MI",MI,40,Carrier,2371.0,Maskapai (Carrier),59.3,110.4
+DLH,"Duluth, MN",MN,55,Carrier,2505.0,Maskapai (Carrier),45.5,96.8
+COD,"Cody, WY",WY,35,Carrier,756.0,Maskapai (Carrier),21.6,62.3
+AZO,"Kalamazoo, MI",MI,35,Carrier,1594.0,Maskapai (Carrier),45.5,85.8
+ROW,"Roswell, NM",NM,36,Carrier,391.0,Maskapai (Carrier),10.9,66.9
+SNA,"Santa Ana, CA",CA,958,Carrier,24145.0,Maskapai (Carrier),25.2,72.4
+SFB,"Sanford, FL",FL,379,Carrier,12347.0,Maskapai (Carrier),32.6,101.7
+LEX,"Lexington, KY",KY,208,Carrier,7199.0,Maskapai (Carrier),34.6,95.8
+SDF,"Louisville, KY",KY,426,Carrier,7890.0,Maskapai (Carrier),18.5,76.1
+LIT,"Little Rock, AR",AR,258,Carrier,4803.0,Maskapai (Carrier),18.6,79.8
+TVC,"Traverse City, MI",MI,217,Carrier,5026.0,Maskapai (Carrier),23.2,76.0
+SJC,"San Jose, CA",CA,899,Carrier,13498.0,Maskapai (Carrier),15.0,53.2
+LGA,"New York, NY",NY,3050,Carrier,71329.0,Maskapai (Carrier),23.4,97.6
+MSN,"Madison, WI",WI,286,Carrier,13635.0,Maskapai (Carrier),47.7,117.7
+BWI,"Baltimore, MD",MD,2459,Carrier,52876.0,Maskapai (Carrier),21.5,71.6
+CLD,"Carlsbad, CA",CA,95,Carrier,1958.0,Maskapai (Carrier),20.6,63.3
+ONT,"Ontario, CA",CA,518,Carrier,16338.0,Maskapai (Carrier),31.5,74.5
+SMF,"Sacramento, CA",CA,1062,Carrier,24478.0,Maskapai (Carrier),23.0,61.9
+RAP,"Rapid City, SD",SD,155,Carrier,4942.0,Maskapai (Carrier),31.9,86.4
+OGG,"Kahului, HI",HI,314,Carrier,8951.0,Maskapai (Carrier),28.5,73.0
+MRY,"Monterey, CA",CA,112,Carrier,2438.0,Maskapai (Carrier),21.8,84.0
+PNS,"Pensacola, FL",FL,381,Carrier,8744.0,Maskapai (Carrier),23.0,91.8
+BHM,"Birmingham, AL",AL,380,Carrier,12594.0,Maskapai (Carrier),33.1,98.6
+ISP,"Islip, NY",NY,116,Carrier,1368.0,Maskapai (Carrier),11.8,93.0
+BIS,"Bismarck/Mandan, ND",ND,52,Carrier,1675.0,Maskapai (Carrier),32.2,89.1
+CAE,"Columbia, SC",SC,119,Carrier,7772.0,Maskapai (Carrier),65.3,133.1
+HPN,"White Plains, NY",NY,248,Carrier,6727.0,Maskapai (Carrier),27.1,133.9
+STT,"Charlotte Amalie, VI",VI,97,Carrier,3007.0,Maskapai (Carrier),31.0,84.4
+LNK,"Lincoln, NE",NE,72,Carrier,2607.0,Maskapai (Carrier),36.2,98.9
+FLG,"Flagstaff, AZ",AZ,36,Carrier,1731.0,Maskapai (Carrier),48.1,189.7
+PGD,"Punta Gorda, FL",FL,141,NAS,1334.0,Lalu Lintas Udara (NAS),9.5,67.6
+PVD,"Providence, RI",RI,341,NAS,6353.0,Lalu Lintas Udara (NAS),18.6,98.3
+MDT,"Harrisburg, PA",PA,150,NAS,2232.0,Lalu Lintas Udara (NAS),14.9,112.1
+CVG,"Cincinnati, OH",KY,700,NAS,13096.0,Lalu Lintas Udara (NAS),18.7,86.3
+SYR,"Syracuse, NY",NY,247,NAS,4012.0,Lalu Lintas Udara (NAS),16.2,98.0
+ICT,"Wichita, KS",KS,193,NAS,5293.0,Lalu Lintas Udara (NAS),27.4,93.3
+LAS,"Las Vegas, NV",NV,4281,NAS,47930.0,Lalu Lintas Udara (NAS),11.2,63.3
+BUR,"Burbank, CA",CA,534,NAS,9507.0,Lalu Lintas Udara (NAS),17.8,63.8
+BGR,"Bangor, ME",ME,153,NAS,4920.0,Lalu Lintas Udara (NAS),32.2,153.7
+PHL,"Philadelphia, PA",PA,3189,NAS,56526.0,Lalu Lintas Udara (NAS),17.7,93.6
+MKE,"Milwaukee, WI",WI,626,NAS,9732.0,Lalu Lintas Udara (NAS),15.5,82.4
+MCO,"Orlando, FL",FL,4046,NAS,75862.0,Lalu Lintas Udara (NAS),18.7,82.8
+AVP,"Scranton/Wilkes-Barre, PA",PA,38,NAS,241.0,Lalu Lintas Udara (NAS),6.3,101.2
+ORF,"Norfolk, VA",VA,555,NAS,11292.0,Lalu Lintas Udara (NAS),20.3,103.1
+BUF,"Buffalo, NY",NY,517,NAS,8489.0,Lalu Lintas Udara (NAS),16.4,86.8
+TPA,"Tampa, FL",FL,1671,NAS,28117.0,Lalu Lintas Udara (NAS),16.8,79.9
+ROC,"Rochester, NY",NY,244,NAS,4459.0,Lalu Lintas Udara (NAS),18.3,81.6
+CLE,"Cleveland, OH",OH,809,NAS,21808.0,Lalu Lintas Udara (NAS),27.0,90.4
+AMA,"Amarillo, TX",TX,85,NAS,1511.0,Lalu Lintas Udara (NAS),17.8,84.1
+BDL,"Hartford, CT",CT,468,NAS,13736.0,Lalu Lintas Udara (NAS),29.4,95.5
+MHT,"Manchester, NH",NH,121,NAS,2755.0,Lalu Lintas Udara (NAS),22.8,114.8
+FCA,"Kalispell, MT",MT,88,NAS,1507.0,Lalu Lintas Udara (NAS),17.1,103.5
+GJT,"Grand Junction, CO",CO,91,NAS,1568.0,Lalu Lintas Udara (NAS),17.2,86.0
+STS,"Santa Rosa, CA",CA,131,NAS,1125.0,Lalu Lintas Udara (NAS),8.6,54.2
+RNO,"Reno, NV",NV,498,NAS,9141.0,Lalu Lintas Udara (NAS),18.4,63.8
+BTR,"Baton Rouge, LA",LA,75,NAS,912.0,Lalu Lintas Udara (NAS),12.2,139.1
+COU,"Columbia, MO",MO,60,NAS,699.0,Lalu Lintas Udara (NAS),11.6,81.6
+GNV,"Gainesville, FL",FL,40,NAS,764.0,Lalu Lintas Udara (NAS),19.1,99.9
+MOB,"Mobile, AL",AL,42,NAS,343.0,Lalu Lintas Udara (NAS),8.2,83.8
+ORH,"Worcester, MA",MA,30,NAS,475.0,Lalu Lintas Udara (NAS),15.8,128.4
+RDD,"Redding, CA",CA,39,NAS,1385.0,Lalu Lintas Udara (NAS),35.5,87.4
+CHO,"Charlottesville, VA",VA,32,NAS,1044.0,Lalu Lintas Udara (NAS),32.6,175.3
+LAN,"Lansing, MI",MI,38,NAS,1626.0,Lalu Lintas Udara (NAS),42.8,147.8
+AZA,"Phoenix, AZ",AZ,117,NAS,998.0,Lalu Lintas Udara (NAS),8.5,74.5
+PVU,"Provo, UT",UT,35,NAS,178.0,Lalu Lintas Udara (NAS),5.1,90.8
+CAK,"Akron, OH",OH,121,NAS,1041.0,Lalu Lintas Udara (NAS),8.6,96.2
+BLV,"Belleville, IL",IL,70,NAS,843.0,Lalu Lintas Udara (NAS),12.0,141.6
+MYR,"Myrtle Beach, SC",SC,388,NAS,6043.0,Lalu Lintas Udara (NAS),15.6,104.5
+OKC,"Oklahoma City, OK",OK,474,NAS,9823.0,Lalu Lintas Udara (NAS),20.7,83.9
+SHV,"Shreveport, LA",LA,157,NAS,1280.0,Lalu Lintas Udara (NAS),8.2,110.7
+BNA,"Nashville, TN",TN,3529,NAS,38323.0,Lalu Lintas Udara (NAS),10.9,65.2
+HSV,"Huntsville, AL",AL,149,NAS,1417.0,Lalu Lintas Udara (NAS),9.5,95.8
+PDX,"Portland, OR",OR,1365,NAS,21544.0,Lalu Lintas Udara (NAS),15.8,61.2
+SAV,"Savannah, GA",GA,468,NAS,6298.0,Lalu Lintas Udara (NAS),13.5,86.9
+CID,"Cedar Rapids/Iowa City, IA",IA,155,NAS,2420.0,Lalu Lintas Udara (NAS),15.6,103.0
+FSD,"Sioux Falls, SD",SD,128,NAS,1372.0,Lalu Lintas Udara (NAS),10.7,114.4
+DSM,"Des Moines, IA",IA,339,NAS,9119.0,Lalu Lintas Udara (NAS),26.9,109.4
+DFW,"Dallas/Fort Worth, TX",TX,9492,NAS,105666.0,Lalu Lintas Udara (NAS),11.1,80.7
+ATL,"Atlanta, GA",GA,9117,NAS,142646.0,Lalu Lintas Udara (NAS),15.6,78.8
+ORD,"Chicago, IL",IL,9004,NAS,133576.0,Lalu Lintas Udara (NAS),14.8,84.8
+STL,"St. Louis, MO",MO,1594,NAS,20787.0,Lalu Lintas Udara (NAS),13.0,66.7
+CHS,"Charleston, SC",SC,589,NAS,16413.0,Lalu Lintas Udara (NAS),27.9,101.7
+ACV,"Arcata/Eureka, CA",CA,104,NAS,2601.0,Lalu Lintas Udara (NAS),25.0,62.9
+PSC,"Pasco/Kennewick/Richland, WA",WA,88,NAS,1459.0,Lalu Lintas Udara (NAS),16.6,72.6
+OTH,"North Bend/Coos Bay, OR",OR,37,NAS,1032.0,Lalu Lintas Udara (NAS),27.9,55.3
+EGE,"Eagle, CO",CO,46,NAS,950.0,Lalu Lintas Udara (NAS),20.7,151.0
+MFR,"Medford, OR",OR,121,NAS,2555.0,Lalu Lintas Udara (NAS),21.1,83.2
+DRO,"Durango, CO",CO,94,NAS,825.0,Lalu Lintas Udara (NAS),8.8,100.7
+IDA,"Idaho Falls, ID",ID,119,NAS,2428.0,Lalu Lintas Udara (NAS),20.4,89.7
+LGB,"Long Beach, CA",CA,194,NAS,1231.0,Lalu Lintas Udara (NAS),6.3,47.7
+LBB,"Lubbock, TX",TX,102,NAS,1013.0,Lalu Lintas Udara (NAS),9.9,80.7
+TUS,"Tucson, AZ",AZ,270,NAS,4701.0,Lalu Lintas Udara (NAS),17.4,69.1
+SGU,"St. George, UT",UT,56,NAS,456.0,Lalu Lintas Udara (NAS),8.1,78.7
+SAF,"Santa Fe, NM",NM,89,NAS,1717.0,Lalu Lintas Udara (NAS),19.3,88.6
+TLH,"Tallahassee, FL",FL,99,NAS,1501.0,Lalu Lintas Udara (NAS),15.2,96.5
+SBA,"Santa Barbara, CA",CA,149,NAS,4947.0,Lalu Lintas Udara (NAS),33.2,78.4
+BQN,"Aguadilla, PR",PR,57,NAS,171.0,Lalu Lintas Udara (NAS),3.0,64.8
+KTN,"Ketchikan, AK",AK,31,NAS,266.0,Lalu Lintas Udara (NAS),8.6,43.2
+MGM,"Montgomery, AL",AL,63,NAS,444.0,Lalu Lintas Udara (NAS),7.0,132.0
+SGF,"Springfield, MO",MO,186,NAS,1882.0,Lalu Lintas Udara (NAS),10.1,81.4
+AUS,"Austin, TX",TX,2423,NAS,37547.0,Lalu Lintas Udara (NAS),15.5,72.3
+BIL,"Billings, MT",MT,75,NAS,994.0,Lalu Lintas Udara (NAS),13.3,103.2
+VPS,"Valparaiso, FL",FL,397,NAS,5926.0,Lalu Lintas Udara (NAS),14.9,91.5
+BOS,"Boston, MA",MA,3632,NAS,78438.0,Lalu Lintas Udara (NAS),21.6,83.2
+PIT,"Pittsburgh, PA",PA,855,NAS,20405.0,Lalu Lintas Udara (NAS),23.9,86.0
+TTN,"Trenton, NJ",NJ,37,NAS,2177.0,Lalu Lintas Udara (NAS),58.8,139.4
+PBI,"West Palm Beach/Palm Beach, FL",FL,556,NAS,12519.0,Lalu Lintas Udara (NAS),22.5,100.6
+DAY,"Dayton, OH",OH,145,NAS,3193.0,Lalu Lintas Udara (NAS),22.0,125.6
+ELM,"Elmira/Corning, NY",NY,33,NAS,329.0,Lalu Lintas Udara (NAS),10.0,114.8
+MLI,"Moline, IL",IL,67,NAS,820.0,Lalu Lintas Udara (NAS),12.2,108.3
+MSP,"Minneapolis, MN",MN,2400,NAS,36489.0,Lalu Lintas Udara (NAS),15.2,68.1
+RSW,"Fort Myers, FL",FL,510,NAS,10995.0,Lalu Lintas Udara (NAS),21.6,89.3
+SFO,"San Francisco, CA",CA,4604,NAS,72709.0,Lalu Lintas Udara (NAS),15.8,66.0
+ABQ,"Albuquerque, NM",NM,483,NAS,6296.0,Lalu Lintas Udara (NAS),13.0,80.9
+HYA,"Hyannis, MA",MA,41,NAS,1358.0,Lalu Lintas Udara (NAS),33.1,81.8
+SAN,"San Diego, CA",CA,2927,NAS,40743.0,Lalu Lintas Udara (NAS),13.9,57.8
+MTJ,"Montrose/Delta, CO",CO,37,NAS,993.0,Lalu Lintas Udara (NAS),26.8,148.0
+SJU,"San Juan, PR",PR,909,NAS,6335.0,Lalu Lintas Udara (NAS),7.0,83.8
+SEA,"Seattle, WA",WA,4517,NAS,65994.0,Lalu Lintas Udara (NAS),14.6,57.0
+ANC,"Anchorage, AK",AK,429,NAS,2248.0,Lalu Lintas Udara (NAS),5.2,59.2
+KOA,"Kona, HI",HI,176,NAS,946.0,Lalu Lintas Udara (NAS),5.4,52.9
+GRI,"Grand Island, NE",NE,30,NAS,82.0,Lalu Lintas Udara (NAS),2.7,99.1
+BFL,"Bakersfield, CA",CA,48,NAS,668.0,Lalu Lintas Udara (NAS),13.9,70.1
+XWA,"Williston, ND",ND,49,NAS,1928.0,Lalu Lintas Udara (NAS),39.3,87.8
+ALB,"Albany, NY",NY,294,NAS,5215.0,Lalu Lintas Udara (NAS),17.7,104.7
+RIC,"Richmond, VA",VA,463,NAS,8258.0,Lalu Lintas Udara (NAS),17.8,88.6
+PIA,"Peoria, IL",IL,109,NAS,2229.0,Lalu Lintas Udara (NAS),20.4,120.9
+TUL,"Tulsa, OK",OK,303,NAS,4037.0,Lalu Lintas Udara (NAS),13.3,78.2
+OMA,"Omaha, NE",NE,503,NAS,9320.0,Lalu Lintas Udara (NAS),18.5,87.4
+MDW,"Chicago, IL",IL,2180,NAS,19609.0,Lalu Lintas Udara (NAS),9.0,61.2
+FLL,"Fort Lauderdale, FL",FL,2544,NAS,47315.0,Lalu Lintas Udara (NAS),18.6,75.5
+MLB,"Melbourne, FL",FL,69,NAS,941.0,Lalu Lintas Udara (NAS),13.6,100.2
+JAX,"Jacksonville, FL",FL,750,NAS,15243.0,Lalu Lintas Udara (NAS),20.3,93.2
+SRQ,"Sarasota/Bradenton, FL",FL,314,NAS,5933.0,Lalu Lintas Udara (NAS),18.9,105.4
+GSO,"Greensboro/High Point, NC",NC,217,NAS,3999.0,Lalu Lintas Udara (NAS),18.4,98.8
+DCA,"Washington, DC",VA,4076,NAS,72417.0,Lalu Lintas Udara (NAS),17.8,89.4
+IAH,"Houston, TX",TX,2791,NAS,58050.0,Lalu Lintas Udara (NAS),20.8,75.8
+JFK,"New York, NY",NY,2734,NAS,66394.0,Lalu Lintas Udara (NAS),24.3,96.0
+ASE,"Aspen, CO",CO,249,NAS,3671.0,Lalu Lintas Udara (NAS),14.7,113.0
+ECP,"Panama City, FL",FL,325,NAS,3494.0,Lalu Lintas Udara (NAS),10.8,84.9
+FAI,"Fairbanks, AK",AK,89,NAS,585.0,Lalu Lintas Udara (NAS),6.6,94.8
+CRP,"Corpus Christi, TX",TX,65,NAS,910.0,Lalu Lintas Udara (NAS),14.0,84.2
+RST,"Rochester, MN",MN,30,NAS,1430.0,Lalu Lintas Udara (NAS),47.7,151.0
+CPR,"Casper, WY",WY,45,NAS,549.0,Lalu Lintas Udara (NAS),12.2,116.5
+MOT,"Minot, ND",ND,44,NAS,628.0,Lalu Lintas Udara (NAS),14.3,106.7
+GEG,"Spokane, WA",WA,381,NAS,6057.0,Lalu Lintas Udara (NAS),15.9,67.9
+ABE,"Allentown/Bethlehem/Easton, PA",PA,104,NAS,963.0,Lalu Lintas Udara (NAS),9.3,135.1
+LCK,"Columbus, OH",OH,44,NAS,323.0,Lalu Lintas Udara (NAS),7.3,100.1
+ATW,"Appleton, WI",WI,112,NAS,3248.0,Lalu Lintas Udara (NAS),29.0,107.1
+HTS,"Ashland, WV",WV,35,NAS,217.0,Lalu Lintas Udara (NAS),6.2,59.3
+GRR,"Grand Rapids, MI",MI,367,NAS,6075.0,Lalu Lintas Udara (NAS),16.6,102.8
+MEM,"Memphis, TN",TN,563,NAS,8949.0,Lalu Lintas Udara (NAS),15.9,73.7
+XNA,"Fayetteville, AR",AR,316,NAS,5491.0,Lalu Lintas Udara (NAS),17.4,101.8
+GUF,"Gulf Shores, AL",AL,44,NAS,354.0,Lalu Lintas Udara (NAS),8.0,128.7
+AVL,"Asheville, NC",NC,264,NAS,5225.0,Lalu Lintas Udara (NAS),19.8,102.5
+ROA,"Roanoke, VA",VA,75,NAS,536.0,Lalu Lintas Udara (NAS),7.1,94.0
+PHX,"Phoenix, AZ",AZ,4765,NAS,53782.0,Lalu Lintas Udara (NAS),11.3,68.7
+SLC,"Salt Lake City, UT",UT,2113,NAS,30147.0,Lalu Lintas Udara (NAS),14.3,67.7
+CLT,"Charlotte, NC",NC,5471,NAS,59527.0,Lalu Lintas Udara (NAS),10.9,81.6
+IAD,"Washington, DC",VA,1334,NAS,35105.0,Lalu Lintas Udara (NAS),26.3,96.8
+LAX,"Los Angeles, CA",CA,4500,NAS,70220.0,Lalu Lintas Udara (NAS),15.6,67.3
+SBP,"San Luis Obispo, CA",CA,110,NAS,3614.0,Lalu Lintas Udara (NAS),32.9,104.9
+CMH,"Columbus, OH",OH,738,NAS,18839.0,Lalu Lintas Udara (NAS),25.5,86.6
+RDU,"Raleigh/Durham, NC",NC,1286,NAS,24952.0,Lalu Lintas Udara (NAS),19.4,103.3
+FAT,"Fresno, CA",CA,283,NAS,4902.0,Lalu Lintas Udara (NAS),17.3,71.9
+SUN,"Sun Valley/Hailey/Ketchum, ID",ID,59,NAS,2055.0,Lalu Lintas Udara (NAS),34.8,86.2
+MSY,"New Orleans, LA",LA,1133,NAS,16562.0,Lalu Lintas Udara (NAS),14.6,80.2
+JAC,"Jackson, WY",WY,261,NAS,4983.0,Lalu Lintas Udara (NAS),19.1,111.2
+BTV,"Burlington, VT",VT,173,NAS,2854.0,Lalu Lintas Udara (NAS),16.5,95.7
+HHH,"Hilton Head, SC",SC,61,NAS,2235.0,Lalu Lintas Udara (NAS),36.6,157.1
+BZN,"Bozeman, MT",MT,349,NAS,9726.0,Lalu Lintas Udara (NAS),27.9,77.0
+DAL,"Dallas, TX",TX,2167,NAS,16173.0,Lalu Lintas Udara (NAS),7.5,54.3
+JNU,"Juneau, AK",AK,71,NAS,489.0,Lalu Lintas Udara (NAS),6.9,49.1
+CRW,"Charleston/Dunbar, WV",WV,71,NAS,757.0,Lalu Lintas Udara (NAS),10.7,97.2
+LFT,"Lafayette, LA",LA,42,NAS,605.0,Lalu Lintas Udara (NAS),14.4,151.1
+ABI,"Abilene, TX",TX,44,NAS,770.0,Lalu Lintas Udara (NAS),17.5,113.1
+COS,"Colorado Springs, CO",CO,276,NAS,4078.0,Lalu Lintas Udara (NAS),14.8,78.6
+SBN,"South Bend, IN",IN,171,NAS,2578.0,Lalu Lintas Udara (NAS),15.1,109.4
+TYS,"Knoxville, TN",TN,348,NAS,6166.0,Lalu Lintas Udara (NAS),17.7,102.7
+DEN,"Denver, CO",CO,8841,NAS,114486.0,Lalu Lintas Udara (NAS),12.9,72.7
+GSP,"Greer, SC",SC,333,NAS,4523.0,Lalu Lintas Udara (NAS),13.6,82.0
+CKB,"Clarksburg/Fairmont, WV",WV,34,NAS,806.0,Lalu Lintas Udara (NAS),23.7,110.6
+TRI,"Bristol/Johnson City/Kingsport, TN",TN,46,NAS,241.0,Lalu Lintas Udara (NAS),5.2,134.7
+ACY,"Atlantic City, NJ",NJ,34,NAS,236.0,Lalu Lintas Udara (NAS),6.9,151.3
+MFE,"Mission/McAllen/Edinburg, TX",TX,85,NAS,1315.0,Lalu Lintas Udara (NAS),15.5,136.6
+SAT,"San Antonio, TX",TX,777,NAS,10498.0,Lalu Lintas Udara (NAS),13.5,74.4
+MSO,"Missoula, MT",MT,121,NAS,2780.0,Lalu Lintas Udara (NAS),23.0,80.8
+ILM,"Wilmington, NC",NC,194,NAS,4334.0,Lalu Lintas Udara (NAS),22.3,116.2
+MIA,"Miami, FL",FL,3260,NAS,58647.0,Lalu Lintas Udara (NAS),18.0,82.0
+MVY,"Martha's Vineyard, MA",MA,88,NAS,3532.0,Lalu Lintas Udara (NAS),40.1,98.7
+ELP,"El Paso, TX",TX,339,NAS,3711.0,Lalu Lintas Udara (NAS),10.9,85.9
+EWR,"Newark, NJ",NJ,2664,NAS,61963.0,Lalu Lintas Udara (NAS),23.3,107.4
+HNL,"Honolulu, HI",HI,847,NAS,7464.0,Lalu Lintas Udara (NAS),8.8,53.0
+OAK,"Oakland, CA",CA,693,NAS,5338.0,Lalu Lintas Udara (NAS),7.7,49.7
+BLI,"Bellingham, WA",WA,37,NAS,393.0,Lalu Lintas Udara (NAS),10.6,53.2
+MAF,"Midland/Odessa, TX",TX,149,NAS,2441.0,Lalu Lintas Udara (NAS),16.4,89.9
+GRK,"Killeen, TX",TX,31,NAS,251.0,Lalu Lintas Udara (NAS),8.1,66.0
+MQT,"Marquette, MI",MI,31,NAS,138.0,Lalu Lintas Udara (NAS),4.5,142.0
+GRB,"Green Bay, WI",WI,41,NAS,737.0,Lalu Lintas Udara (NAS),18.0,107.7
+ITO,"Hilo, HI",HI,96,NAS,393.0,Lalu Lintas Udara (NAS),4.1,36.5
+FNT,"Flint, MI",MI,57,NAS,1650.0,Lalu Lintas Udara (NAS),28.9,171.5
+MCI,"Kansas City, MO",MO,983,NAS,14849.0,Lalu Lintas Udara (NAS),15.1,72.9
+FWA,"Fort Wayne, IN",IN,110,NAS,2046.0,Lalu Lintas Udara (NAS),18.6,108.4
+PIE,"St. Petersburg, FL",FL,269,NAS,6044.0,Lalu Lintas Udara (NAS),22.5,88.8
+IND,"Indianapolis, IN",IN,813,NAS,18123.0,Lalu Lintas Udara (NAS),22.3,84.7
+USA,"Concord, NC",NC,39,NAS,316.0,Lalu Lintas Udara (NAS),8.1,96.0
+EYW,"Key West, FL",FL,169,NAS,3890.0,Lalu Lintas Udara (NAS),23.0,115.8
+SWF,"Newburgh/Poughkeepsie, NY",NY,32,NAS,1201.0,Lalu Lintas Udara (NAS),37.5,109.4
+CHA,"Chattanooga, TN",TN,126,NAS,847.0,Lalu Lintas Udara (NAS),6.7,102.8
+HOU,"Houston, TX",TX,1443,NAS,12590.0,Lalu Lintas Udara (NAS),8.7,58.0
+FAR,"Fargo, ND",ND,102,NAS,3102.0,Lalu Lintas Udara (NAS),30.4,91.5
+BOI,"Boise, ID",ID,442,NAS,10040.0,Lalu Lintas Udara (NAS),22.7,63.3
+PWM,"Portland, ME",ME,289,NAS,10622.0,Lalu Lintas Udara (NAS),36.8,106.6
+DTW,"Detroit, MI",MI,2650,NAS,37993.0,Lalu Lintas Udara (NAS),14.3,77.8
+ACK,"Nantucket, MA",MA,157,NAS,6378.0,Lalu Lintas Udara (NAS),40.6,109.7
+EUG,"Eugene, OR",OR,202,NAS,5236.0,Lalu Lintas Udara (NAS),25.9,76.6
+PSP,"Palm Springs, CA",CA,176,NAS,3944.0,Lalu Lintas Udara (NAS),22.4,72.5
+LIH,"Lihue, HI",HI,191,NAS,907.0,Lalu Lintas Udara (NAS),4.7,47.6
+RDM,"Bend/Redmond, OR",OR,161,NAS,5235.0,Lalu Lintas Udara (NAS),32.5,66.3
+HRL,"Harlingen/San Benito, TX",TX,79,NAS,696.0,Lalu Lintas Udara (NAS),8.8,89.8
+JAN,"Jackson/Vicksburg, MS",MS,111,NAS,1264.0,Lalu Lintas Udara (NAS),11.4,89.5
+GPT,"Gulfport/Biloxi, MS",MS,49,NAS,1067.0,Lalu Lintas Udara (NAS),21.8,93.4
+DAB,"Daytona Beach, FL",FL,83,NAS,1388.0,Lalu Lintas Udara (NAS),16.7,101.6
+MBS,"Saginaw/Bay City/Midland, MI",MI,40,NAS,191.0,Lalu Lintas Udara (NAS),4.8,110.4
+DLH,"Duluth, MN",MN,55,NAS,796.0,Lalu Lintas Udara (NAS),14.5,96.8
+COD,"Cody, WY",WY,35,NAS,486.0,Lalu Lintas Udara (NAS),13.9,62.3
+AZO,"Kalamazoo, MI",MI,35,NAS,129.0,Lalu Lintas Udara (NAS),3.7,85.8
+ROW,"Roswell, NM",NM,36,NAS,625.0,Lalu Lintas Udara (NAS),17.4,66.9
+SNA,"Santa Ana, CA",CA,958,NAS,16411.0,Lalu Lintas Udara (NAS),17.1,72.4
+SFB,"Sanford, FL",FL,379,NAS,4311.0,Lalu Lintas Udara (NAS),11.4,101.7
+LEX,"Lexington, KY",KY,208,NAS,2100.0,Lalu Lintas Udara (NAS),10.1,95.8
+SDF,"Louisville, KY",KY,426,NAS,7075.0,Lalu Lintas Udara (NAS),16.6,76.1
+LIT,"Little Rock, AR",AR,258,NAS,3894.0,Lalu Lintas Udara (NAS),15.1,79.8
+TVC,"Traverse City, MI",MI,217,NAS,3659.0,Lalu Lintas Udara (NAS),16.9,76.0
+SJC,"San Jose, CA",CA,899,NAS,10605.0,Lalu Lintas Udara (NAS),11.8,53.2
+LGA,"New York, NY",NY,3050,NAS,83583.0,Lalu Lintas Udara (NAS),27.4,97.6
+MSN,"Madison, WI",WI,286,NAS,6336.0,Lalu Lintas Udara (NAS),22.2,117.7
+BWI,"Baltimore, MD",MD,2459,NAS,33083.0,Lalu Lintas Udara (NAS),13.5,71.6
+CLD,"Carlsbad, CA",CA,95,NAS,2534.0,Lalu Lintas Udara (NAS),26.7,63.3
+ONT,"Ontario, CA",CA,518,NAS,6954.0,Lalu Lintas Udara (NAS),13.4,74.5
+SMF,"Sacramento, CA",CA,1062,NAS,11951.0,Lalu Lintas Udara (NAS),11.3,61.9
+RAP,"Rapid City, SD",SD,155,NAS,2779.0,Lalu Lintas Udara (NAS),17.9,86.4
+OGG,"Kahului, HI",HI,314,NAS,2049.0,Lalu Lintas Udara (NAS),6.5,73.0
+MRY,"Monterey, CA",CA,112,NAS,4256.0,Lalu Lintas Udara (NAS),38.0,84.0
+PNS,"Pensacola, FL",FL,381,NAS,5273.0,Lalu Lintas Udara (NAS),13.8,91.8
+BHM,"Birmingham, AL",AL,380,NAS,5321.0,Lalu Lintas Udara (NAS),14.0,98.6
+ISP,"Islip, NY",NY,116,NAS,1598.0,Lalu Lintas Udara (NAS),13.8,93.0
+BIS,"Bismarck/Mandan, ND",ND,52,NAS,841.0,Lalu Lintas Udara (NAS),16.2,89.1
+CAE,"Columbia, SC",SC,119,NAS,1439.0,Lalu Lintas Udara (NAS),12.1,133.1
+HPN,"White Plains, NY",NY,248,NAS,8731.0,Lalu Lintas Udara (NAS),35.2,133.9
+STT,"Charlotte Amalie, VI",VI,97,NAS,770.0,Lalu Lintas Udara (NAS),7.9,84.4
+LNK,"Lincoln, NE",NE,72,NAS,1635.0,Lalu Lintas Udara (NAS),22.7,98.9
+FLG,"Flagstaff, AZ",AZ,36,NAS,211.0,Lalu Lintas Udara (NAS),5.9,189.7
+PGD,"Punta Gorda, FL",FL,141,Weather_Security,2503.0,Cuaca & Keamanan,17.8,67.6
+PVD,"Providence, RI",RI,341,Weather_Security,2741.0,Cuaca & Keamanan,8.0,98.3
+MDT,"Harrisburg, PA",PA,150,Weather_Security,1922.0,Cuaca & Keamanan,12.8,112.1
+CVG,"Cincinnati, OH",KY,700,Weather_Security,3386.0,Cuaca & Keamanan,4.8,86.3
+SYR,"Syracuse, NY",NY,247,Weather_Security,795.0,Cuaca & Keamanan,3.2,98.0
+ICT,"Wichita, KS",KS,193,Weather_Security,1280.0,Cuaca & Keamanan,6.6,93.3
+LAS,"Las Vegas, NV",NV,4281,Weather_Security,4157.0,Cuaca & Keamanan,1.0,63.3
+BUR,"Burbank, CA",CA,534,Weather_Security,1160.0,Cuaca & Keamanan,2.2,63.8
+BGR,"Bangor, ME",ME,153,Weather_Security,1900.0,Cuaca & Keamanan,12.4,153.7
+PHL,"Philadelphia, PA",PA,3189,Weather_Security,39770.0,Cuaca & Keamanan,12.5,93.6
+MKE,"Milwaukee, WI",WI,626,Weather_Security,2673.0,Cuaca & Keamanan,4.3,82.4
+MCO,"Orlando, FL",FL,4046,Weather_Security,25039.0,Cuaca & Keamanan,6.2,82.8
+AVP,"Scranton/Wilkes-Barre, PA",PA,38,Weather_Security,80.0,Cuaca & Keamanan,2.1,101.2
+ORF,"Norfolk, VA",VA,555,Weather_Security,2673.0,Cuaca & Keamanan,4.8,103.1
+BUF,"Buffalo, NY",NY,517,Weather_Security,548.0,Cuaca & Keamanan,1.1,86.8
+TPA,"Tampa, FL",FL,1671,Weather_Security,5601.0,Cuaca & Keamanan,3.4,79.9
+ROC,"Rochester, NY",NY,244,Weather_Security,755.0,Cuaca & Keamanan,3.1,81.6
+CLE,"Cleveland, OH",OH,809,Weather_Security,4247.0,Cuaca & Keamanan,5.2,90.4
+AMA,"Amarillo, TX",TX,85,Weather_Security,834.0,Cuaca & Keamanan,9.8,84.1
+BDL,"Hartford, CT",CT,468,Weather_Security,4364.0,Cuaca & Keamanan,9.3,95.5
+MHT,"Manchester, NH",NH,121,Weather_Security,1333.0,Cuaca & Keamanan,11.0,114.8
+FCA,"Kalispell, MT",MT,88,Weather_Security,362.0,Cuaca & Keamanan,4.1,103.5
+GJT,"Grand Junction, CO",CO,91,Weather_Security,968.0,Cuaca & Keamanan,10.6,86.0
+STS,"Santa Rosa, CA",CA,131,Weather_Security,43.0,Cuaca & Keamanan,0.3,54.2
+RNO,"Reno, NV",NV,498,Weather_Security,634.0,Cuaca & Keamanan,1.3,63.8
+BTR,"Baton Rouge, LA",LA,75,Weather_Security,454.0,Cuaca & Keamanan,6.1,139.1
+COU,"Columbia, MO",MO,60,Weather_Security,1060.0,Cuaca & Keamanan,17.7,81.6
+GNV,"Gainesville, FL",FL,40,Weather_Security,117.0,Cuaca & Keamanan,2.9,99.9
+MOB,"Mobile, AL",AL,42,Weather_Security,253.0,Cuaca & Keamanan,6.0,83.8
+ORH,"Worcester, MA",MA,30,Weather_Security,17.0,Cuaca & Keamanan,0.6,128.4
+RDD,"Redding, CA",CA,39,Weather_Security,372.0,Cuaca & Keamanan,9.5,87.4
+CHO,"Charlottesville, VA",VA,32,Weather_Security,1743.0,Cuaca & Keamanan,54.5,175.3
+LAN,"Lansing, MI",MI,38,Weather_Security,590.0,Cuaca & Keamanan,15.5,147.8
+AZA,"Phoenix, AZ",AZ,117,Weather_Security,307.0,Cuaca & Keamanan,2.6,74.5
+PVU,"Provo, UT",UT,35,Weather_Security,201.0,Cuaca & Keamanan,5.7,90.8
+CAK,"Akron, OH",OH,121,Weather_Security,374.0,Cuaca & Keamanan,3.1,96.2
+BLV,"Belleville, IL",IL,70,Weather_Security,1092.0,Cuaca & Keamanan,15.6,141.6
+MYR,"Myrtle Beach, SC",SC,388,Weather_Security,1917.0,Cuaca & Keamanan,4.9,104.5
+OKC,"Oklahoma City, OK",OK,474,Weather_Security,2732.0,Cuaca & Keamanan,5.8,83.9
+SHV,"Shreveport, LA",LA,157,Weather_Security,2597.0,Cuaca & Keamanan,16.5,110.7
+BNA,"Nashville, TN",TN,3529,Weather_Security,9956.0,Cuaca & Keamanan,2.8,65.2
+HSV,"Huntsville, AL",AL,149,Weather_Security,1832.0,Cuaca & Keamanan,12.3,95.8
+PDX,"Portland, OR",OR,1365,Weather_Security,1773.0,Cuaca & Keamanan,1.3,61.2
+SAV,"Savannah, GA",GA,468,Weather_Security,3667.0,Cuaca & Keamanan,7.8,86.9
+CID,"Cedar Rapids/Iowa City, IA",IA,155,Weather_Security,2033.0,Cuaca & Keamanan,13.1,103.0
+FSD,"Sioux Falls, SD",SD,128,Weather_Security,1045.0,Cuaca & Keamanan,8.2,114.4
+DSM,"Des Moines, IA",IA,339,Weather_Security,2067.0,Cuaca & Keamanan,6.1,109.4
+DFW,"Dallas/Fort Worth, TX",TX,9492,Weather_Security,32712.0,Cuaca & Keamanan,3.4,80.7
+ATL,"Atlanta, GA",GA,9117,Weather_Security,44881.0,Cuaca & Keamanan,4.9,78.8
+ORD,"Chicago, IL",IL,9004,Weather_Security,74537.0,Cuaca & Keamanan,8.3,84.8
+STL,"St. Louis, MO",MO,1594,Weather_Security,5287.0,Cuaca & Keamanan,3.3,66.7
+CHS,"Charleston, SC",SC,589,Weather_Security,4238.0,Cuaca & Keamanan,7.2,101.7
+ACV,"Arcata/Eureka, CA",CA,104,Weather_Security,839.0,Cuaca & Keamanan,8.1,62.9
+PSC,"Pasco/Kennewick/Richland, WA",WA,88,Weather_Security,181.0,Cuaca & Keamanan,2.1,72.6
+OTH,"North Bend/Coos Bay, OR",OR,37,Weather_Security,0.0,Cuaca & Keamanan,0.0,55.3
+EGE,"Eagle, CO",CO,46,Weather_Security,130.0,Cuaca & Keamanan,2.8,151.0
+MFR,"Medford, OR",OR,121,Weather_Security,1570.0,Cuaca & Keamanan,13.0,83.2
+DRO,"Durango, CO",CO,94,Weather_Security,1075.0,Cuaca & Keamanan,11.4,100.7
+IDA,"Idaho Falls, ID",ID,119,Weather_Security,3059.0,Cuaca & Keamanan,25.7,89.7
+LGB,"Long Beach, CA",CA,194,Weather_Security,249.0,Cuaca & Keamanan,1.3,47.7
+LBB,"Lubbock, TX",TX,102,Weather_Security,679.0,Cuaca & Keamanan,6.7,80.7
+TUS,"Tucson, AZ",AZ,270,Weather_Security,2028.0,Cuaca & Keamanan,7.5,69.1
+SGU,"St. George, UT",UT,56,Weather_Security,210.0,Cuaca & Keamanan,3.8,78.7
+SAF,"Santa Fe, NM",NM,89,Weather_Security,708.0,Cuaca & Keamanan,8.0,88.6
+TLH,"Tallahassee, FL",FL,99,Weather_Security,353.0,Cuaca & Keamanan,3.6,96.5
+SBA,"Santa Barbara, CA",CA,149,Weather_Security,291.0,Cuaca & Keamanan,2.0,78.4
+BQN,"Aguadilla, PR",PR,57,Weather_Security,2.0,Cuaca & Keamanan,0.0,64.8
+KTN,"Ketchikan, AK",AK,31,Weather_Security,0.0,Cuaca & Keamanan,0.0,43.2
+MGM,"Montgomery, AL",AL,63,Weather_Security,1762.0,Cuaca & Keamanan,28.0,132.0
+SGF,"Springfield, MO",MO,186,Weather_Security,2175.0,Cuaca & Keamanan,11.7,81.4
+AUS,"Austin, TX",TX,2423,Weather_Security,4372.0,Cuaca & Keamanan,1.8,72.3
+BIL,"Billings, MT",MT,75,Weather_Security,1434.0,Cuaca & Keamanan,19.1,103.2
+VPS,"Valparaiso, FL",FL,397,Weather_Security,1301.0,Cuaca & Keamanan,3.3,91.5
+BOS,"Boston, MA",MA,3632,Weather_Security,6700.0,Cuaca & Keamanan,1.8,83.2
+PIT,"Pittsburgh, PA",PA,855,Weather_Security,2390.0,Cuaca & Keamanan,2.8,86.0
+TTN,"Trenton, NJ",NJ,37,Weather_Security,103.0,Cuaca & Keamanan,2.8,139.4
+PBI,"West Palm Beach/Palm Beach, FL",FL,556,Weather_Security,4610.0,Cuaca & Keamanan,8.3,100.6
+DAY,"Dayton, OH",OH,145,Weather_Security,466.0,Cuaca & Keamanan,3.2,125.6
+ELM,"Elmira/Corning, NY",NY,33,Weather_Security,1167.0,Cuaca & Keamanan,35.4,114.8
+MLI,"Moline, IL",IL,67,Weather_Security,523.0,Cuaca & Keamanan,7.8,108.3
+MSP,"Minneapolis, MN",MN,2400,Weather_Security,7192.0,Cuaca & Keamanan,3.0,68.1
+RSW,"Fort Myers, FL",FL,510,Weather_Security,3340.0,Cuaca & Keamanan,6.5,89.3
+SFO,"San Francisco, CA",CA,4604,Weather_Security,6328.0,Cuaca & Keamanan,1.4,66.0
+ABQ,"Albuquerque, NM",NM,483,Weather_Security,1783.0,Cuaca & Keamanan,3.7,80.9
+HYA,"Hyannis, MA",MA,41,Weather_Security,246.0,Cuaca & Keamanan,6.0,81.8
+SAN,"San Diego, CA",CA,2927,Weather_Security,3491.0,Cuaca & Keamanan,1.2,57.8
+MTJ,"Montrose/Delta, CO",CO,37,Weather_Security,108.0,Cuaca & Keamanan,2.9,148.0
+SJU,"San Juan, PR",PR,909,Weather_Security,1166.0,Cuaca & Keamanan,1.3,83.8
+SEA,"Seattle, WA",WA,4517,Weather_Security,13815.0,Cuaca & Keamanan,3.1,57.0
+ANC,"Anchorage, AK",AK,429,Weather_Security,436.0,Cuaca & Keamanan,1.0,59.2
+KOA,"Kona, HI",HI,176,Weather_Security,46.0,Cuaca & Keamanan,0.3,52.9
+GRI,"Grand Island, NE",NE,30,Weather_Security,606.0,Cuaca & Keamanan,20.2,99.1
+BFL,"Bakersfield, CA",CA,48,Weather_Security,56.0,Cuaca & Keamanan,1.2,70.1
+XWA,"Williston, ND",ND,49,Weather_Security,401.0,Cuaca & Keamanan,8.2,87.8
+ALB,"Albany, NY",NY,294,Weather_Security,1432.0,Cuaca & Keamanan,4.9,104.7
+RIC,"Richmond, VA",VA,463,Weather_Security,2175.0,Cuaca & Keamanan,4.7,88.6
+PIA,"Peoria, IL",IL,109,Weather_Security,893.0,Cuaca & Keamanan,8.2,120.9
+TUL,"Tulsa, OK",OK,303,Weather_Security,2053.0,Cuaca & Keamanan,6.8,78.2
+OMA,"Omaha, NE",NE,503,Weather_Security,1443.0,Cuaca & Keamanan,2.9,87.4
+MDW,"Chicago, IL",IL,2180,Weather_Security,7869.0,Cuaca & Keamanan,3.6,61.2
+FLL,"Fort Lauderdale, FL",FL,2544,Weather_Security,10457.0,Cuaca & Keamanan,4.1,75.5
+MLB,"Melbourne, FL",FL,69,Weather_Security,925.0,Cuaca & Keamanan,13.4,100.2
+JAX,"Jacksonville, FL",FL,750,Weather_Security,6358.0,Cuaca & Keamanan,8.5,93.2
+SRQ,"Sarasota/Bradenton, FL",FL,314,Weather_Security,1848.0,Cuaca & Keamanan,5.9,105.4
+GSO,"Greensboro/High Point, NC",NC,217,Weather_Security,3002.0,Cuaca & Keamanan,13.8,98.8
+DCA,"Washington, DC",VA,4076,Weather_Security,31126.0,Cuaca & Keamanan,7.6,89.4
+IAH,"Houston, TX",TX,2791,Weather_Security,9310.0,Cuaca & Keamanan,3.3,75.8
+JFK,"New York, NY",NY,2734,Weather_Security,15860.0,Cuaca & Keamanan,5.8,96.0
+ASE,"Aspen, CO",CO,249,Weather_Security,10603.0,Cuaca & Keamanan,42.6,113.0
+ECP,"Panama City, FL",FL,325,Weather_Security,2516.0,Cuaca & Keamanan,7.7,84.9
+FAI,"Fairbanks, AK",AK,89,Weather_Security,0.0,Cuaca & Keamanan,0.0,94.8
+CRP,"Corpus Christi, TX",TX,65,Weather_Security,1234.0,Cuaca & Keamanan,19.0,84.2
+RST,"Rochester, MN",MN,30,Weather_Security,92.0,Cuaca & Keamanan,3.1,151.0
+CPR,"Casper, WY",WY,45,Weather_Security,476.0,Cuaca & Keamanan,10.6,116.5
+MOT,"Minot, ND",ND,44,Weather_Security,56.0,Cuaca & Keamanan,1.3,106.7
+GEG,"Spokane, WA",WA,381,Weather_Security,1138.0,Cuaca & Keamanan,3.0,67.9
+ABE,"Allentown/Bethlehem/Easton, PA",PA,104,Weather_Security,1960.0,Cuaca & Keamanan,18.8,135.1
+LCK,"Columbus, OH",OH,44,Weather_Security,183.0,Cuaca & Keamanan,4.2,100.1
+ATW,"Appleton, WI",WI,112,Weather_Security,977.0,Cuaca & Keamanan,8.7,107.1
+HTS,"Ashland, WV",WV,35,Weather_Security,200.0,Cuaca & Keamanan,5.7,59.3
+GRR,"Grand Rapids, MI",MI,367,Weather_Security,2611.0,Cuaca & Keamanan,7.1,102.8
+MEM,"Memphis, TN",TN,563,Weather_Security,2747.0,Cuaca & Keamanan,4.9,73.7
+XNA,"Fayetteville, AR",AR,316,Weather_Security,4074.0,Cuaca & Keamanan,12.9,101.8
+GUF,"Gulf Shores, AL",AL,44,Weather_Security,53.0,Cuaca & Keamanan,1.2,128.7
+AVL,"Asheville, NC",NC,264,Weather_Security,2488.0,Cuaca & Keamanan,9.4,102.5
+ROA,"Roanoke, VA",VA,75,Weather_Security,261.0,Cuaca & Keamanan,3.5,94.0
+PHX,"Phoenix, AZ",AZ,4765,Weather_Security,9526.0,Cuaca & Keamanan,2.0,68.7
+SLC,"Salt Lake City, UT",UT,2113,Weather_Security,10256.0,Cuaca & Keamanan,4.9,67.7
+CLT,"Charlotte, NC",NC,5471,Weather_Security,33619.0,Cuaca & Keamanan,6.1,81.6
+IAD,"Washington, DC",VA,1334,Weather_Security,19200.0,Cuaca & Keamanan,14.4,96.8
+LAX,"Los Angeles, CA",CA,4500,Weather_Security,4670.0,Cuaca & Keamanan,1.0,67.3
+SBP,"San Luis Obispo, CA",CA,110,Weather_Security,45.0,Cuaca & Keamanan,0.4,104.9
+CMH,"Columbus, OH",OH,738,Weather_Security,1758.0,Cuaca & Keamanan,2.4,86.6
+RDU,"Raleigh/Durham, NC",NC,1286,Weather_Security,12543.0,Cuaca & Keamanan,9.8,103.3
+FAT,"Fresno, CA",CA,283,Weather_Security,684.0,Cuaca & Keamanan,2.4,71.9
+SUN,"Sun Valley/Hailey/Ketchum, ID",ID,59,Weather_Security,174.0,Cuaca & Keamanan,2.9,86.2
+MSY,"New Orleans, LA",LA,1133,Weather_Security,4962.0,Cuaca & Keamanan,4.4,80.2
+JAC,"Jackson, WY",WY,261,Weather_Security,1062.0,Cuaca & Keamanan,4.1,111.2
+BTV,"Burlington, VT",VT,173,Weather_Security,2469.0,Cuaca & Keamanan,14.3,95.7
+HHH,"Hilton Head, SC",SC,61,Weather_Security,2436.0,Cuaca & Keamanan,39.9,157.1
+BZN,"Bozeman, MT",MT,349,Weather_Security,3283.0,Cuaca & Keamanan,9.4,77.0
+DAL,"Dallas, TX",TX,2167,Weather_Security,1767.0,Cuaca & Keamanan,0.8,54.3
+JNU,"Juneau, AK",AK,71,Weather_Security,31.0,Cuaca & Keamanan,0.4,49.1
+CRW,"Charleston/Dunbar, WV",WV,71,Weather_Security,196.0,Cuaca & Keamanan,2.8,97.2
+LFT,"Lafayette, LA",LA,42,Weather_Security,203.0,Cuaca & Keamanan,4.8,151.1
+ABI,"Abilene, TX",TX,44,Weather_Security,497.0,Cuaca & Keamanan,11.3,113.1
+COS,"Colorado Springs, CO",CO,276,Weather_Security,2669.0,Cuaca & Keamanan,9.7,78.6
+SBN,"South Bend, IN",IN,171,Weather_Security,2487.0,Cuaca & Keamanan,14.5,109.4
+TYS,"Knoxville, TN",TN,348,Weather_Security,4752.0,Cuaca & Keamanan,13.7,102.7
+DEN,"Denver, CO",CO,8841,Weather_Security,27609.0,Cuaca & Keamanan,3.1,72.7
+GSP,"Greer, SC",SC,333,Weather_Security,2142.0,Cuaca & Keamanan,6.4,82.0
+CKB,"Clarksburg/Fairmont, WV",WV,34,Weather_Security,36.0,Cuaca & Keamanan,1.1,110.6
+TRI,"Bristol/Johnson City/Kingsport, TN",TN,46,Weather_Security,891.0,Cuaca & Keamanan,19.4,134.7
+ACY,"Atlantic City, NJ",NJ,34,Weather_Security,998.0,Cuaca & Keamanan,29.4,151.3
+MFE,"Mission/McAllen/Edinburg, TX",TX,85,Weather_Security,502.0,Cuaca & Keamanan,5.9,136.6
+SAT,"San Antonio, TX",TX,777,Weather_Security,4150.0,Cuaca & Keamanan,5.3,74.4
+MSO,"Missoula, MT",MT,121,Weather_Security,791.0,Cuaca & Keamanan,6.5,80.8
+ILM,"Wilmington, NC",NC,194,Weather_Security,3714.0,Cuaca & Keamanan,19.1,116.2
+MIA,"Miami, FL",FL,3260,Weather_Security,30821.0,Cuaca & Keamanan,9.5,82.0
+MVY,"Martha's Vineyard, MA",MA,88,Weather_Security,460.0,Cuaca & Keamanan,5.2,98.7
+ELP,"El Paso, TX",TX,339,Weather_Security,2359.0,Cuaca & Keamanan,7.0,85.9
+EWR,"Newark, NJ",NJ,2664,Weather_Security,37487.0,Cuaca & Keamanan,14.1,107.4
+HNL,"Honolulu, HI",HI,847,Weather_Security,200.0,Cuaca & Keamanan,0.2,53.0
+OAK,"Oakland, CA",CA,693,Weather_Security,112.0,Cuaca & Keamanan,0.2,49.7
+BLI,"Bellingham, WA",WA,37,Weather_Security,0.0,Cuaca & Keamanan,0.0,53.2
+MAF,"Midland/Odessa, TX",TX,149,Weather_Security,1062.0,Cuaca & Keamanan,7.1,89.9
+GRK,"Killeen, TX",TX,31,Weather_Security,132.0,Cuaca & Keamanan,4.3,66.0
+MQT,"Marquette, MI",MI,31,Weather_Security,687.0,Cuaca & Keamanan,22.2,142.0
+GRB,"Green Bay, WI",WI,41,Weather_Security,1259.0,Cuaca & Keamanan,30.7,107.7
+ITO,"Hilo, HI",HI,96,Weather_Security,0.0,Cuaca & Keamanan,0.0,36.5
+FNT,"Flint, MI",MI,57,Weather_Security,460.0,Cuaca & Keamanan,8.1,171.5
+MCI,"Kansas City, MO",MO,983,Weather_Security,3880.0,Cuaca & Keamanan,3.9,72.9
+FWA,"Fort Wayne, IN",IN,110,Weather_Security,218.0,Cuaca & Keamanan,2.0,108.4
+PIE,"St. Petersburg, FL",FL,269,Weather_Security,4052.0,Cuaca & Keamanan,15.1,88.8
+IND,"Indianapolis, IN",IN,813,Weather_Security,3243.0,Cuaca & Keamanan,4.0,84.7
+USA,"Concord, NC",NC,39,Weather_Security,346.0,Cuaca & Keamanan,8.9,96.0
+EYW,"Key West, FL",FL,169,Weather_Security,3273.0,Cuaca & Keamanan,19.4,115.8
+SWF,"Newburgh/Poughkeepsie, NY",NY,32,Weather_Security,3.0,Cuaca & Keamanan,0.1,109.4
+CHA,"Chattanooga, TN",TN,126,Weather_Security,1604.0,Cuaca & Keamanan,12.7,102.8
+HOU,"Houston, TX",TX,1443,Weather_Security,5983.0,Cuaca & Keamanan,4.1,58.0
+FAR,"Fargo, ND",ND,102,Weather_Security,768.0,Cuaca & Keamanan,7.5,91.5
+BOI,"Boise, ID",ID,442,Weather_Security,1263.0,Cuaca & Keamanan,2.9,63.3
+PWM,"Portland, ME",ME,289,Weather_Security,640.0,Cuaca & Keamanan,2.2,106.6
+DTW,"Detroit, MI",MI,2650,Weather_Security,13710.0,Cuaca & Keamanan,5.2,77.8
+ACK,"Nantucket, MA",MA,157,Weather_Security,1745.0,Cuaca & Keamanan,11.1,109.7
+EUG,"Eugene, OR",OR,202,Weather_Security,689.0,Cuaca & Keamanan,3.4,76.6
+PSP,"Palm Springs, CA",CA,176,Weather_Security,475.0,Cuaca & Keamanan,2.7,72.5
+LIH,"Lihue, HI",HI,191,Weather_Security,97.0,Cuaca & Keamanan,0.5,47.6
+RDM,"Bend/Redmond, OR",OR,161,Weather_Security,478.0,Cuaca & Keamanan,3.0,66.3
+HRL,"Harlingen/San Benito, TX",TX,79,Weather_Security,365.0,Cuaca & Keamanan,4.6,89.8
+JAN,"Jackson/Vicksburg, MS",MS,111,Weather_Security,927.0,Cuaca & Keamanan,8.4,89.5
+GPT,"Gulfport/Biloxi, MS",MS,49,Weather_Security,8.0,Cuaca & Keamanan,0.2,93.4
+DAB,"Daytona Beach, FL",FL,83,Weather_Security,1050.0,Cuaca & Keamanan,12.7,101.6
+MBS,"Saginaw/Bay City/Midland, MI",MI,40,Weather_Security,999.0,Cuaca & Keamanan,25.0,110.4
+DLH,"Duluth, MN",MN,55,Weather_Security,100.0,Cuaca & Keamanan,1.8,96.8
+COD,"Cody, WY",WY,35,Weather_Security,186.0,Cuaca & Keamanan,5.3,62.3
+AZO,"Kalamazoo, MI",MI,35,Weather_Security,781.0,Cuaca & Keamanan,22.3,85.8
+ROW,"Roswell, NM",NM,36,Weather_Security,359.0,Cuaca & Keamanan,10.0,66.9
+SNA,"Santa Ana, CA",CA,958,Weather_Security,3472.0,Cuaca & Keamanan,3.6,72.4
+SFB,"Sanford, FL",FL,379,Weather_Security,11177.0,Cuaca & Keamanan,29.5,101.7
+LEX,"Lexington, KY",KY,208,Weather_Security,2536.0,Cuaca & Keamanan,12.2,95.8
+SDF,"Louisville, KY",KY,426,Weather_Security,1690.0,Cuaca & Keamanan,4.0,76.1
+LIT,"Little Rock, AR",AR,258,Weather_Security,2578.0,Cuaca & Keamanan,10.0,79.8
+TVC,"Traverse City, MI",MI,217,Weather_Security,1266.0,Cuaca & Keamanan,5.8,76.0
+SJC,"San Jose, CA",CA,899,Weather_Security,660.0,Cuaca & Keamanan,0.7,53.2
+LGA,"New York, NY",NY,3050,Weather_Security,27269.0,Cuaca & Keamanan,8.9,97.6
+MSN,"Madison, WI",WI,286,Weather_Security,2773.0,Cuaca & Keamanan,9.7,117.7
+BWI,"Baltimore, MD",MD,2459,Weather_Security,17262.0,Cuaca & Keamanan,7.0,71.6
+CLD,"Carlsbad, CA",CA,95,Weather_Security,0.0,Cuaca & Keamanan,0.0,63.3
+ONT,"Ontario, CA",CA,518,Weather_Security,566.0,Cuaca & Keamanan,1.1,74.5
+SMF,"Sacramento, CA",CA,1062,Weather_Security,1290.0,Cuaca & Keamanan,1.2,61.9
+RAP,"Rapid City, SD",SD,155,Weather_Security,1448.0,Cuaca & Keamanan,9.3,86.4
+OGG,"Kahului, HI",HI,314,Weather_Security,24.0,Cuaca & Keamanan,0.1,73.0
+MRY,"Monterey, CA",CA,112,Weather_Security,1100.0,Cuaca & Keamanan,9.8,84.0
+PNS,"Pensacola, FL",FL,381,Weather_Security,4896.0,Cuaca & Keamanan,12.9,91.8
+BHM,"Birmingham, AL",AL,380,Weather_Security,2286.0,Cuaca & Keamanan,6.0,98.6
+ISP,"Islip, NY",NY,116,Weather_Security,4157.0,Cuaca & Keamanan,35.8,93.0
+BIS,"Bismarck/Mandan, ND",ND,52,Weather_Security,630.0,Cuaca & Keamanan,12.1,89.1
+CAE,"Columbia, SC",SC,119,Weather_Security,932.0,Cuaca & Keamanan,7.8,133.1
+HPN,"White Plains, NY",NY,248,Weather_Security,3491.0,Cuaca & Keamanan,14.1,133.9
+STT,"Charlotte Amalie, VI",VI,97,Weather_Security,115.0,Cuaca & Keamanan,1.2,84.4
+LNK,"Lincoln, NE",NE,72,Weather_Security,789.0,Cuaca & Keamanan,11.0,98.9
+FLG,"Flagstaff, AZ",AZ,36,Weather_Security,480.0,Cuaca & Keamanan,13.3,189.7

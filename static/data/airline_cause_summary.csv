@@ -1,0 +1,49 @@
+AirlineName,JumlahPenerbanganTerlambat,KodePenyebab,TotalMenitKeterlambatan,Penyebab,RataRata_Menit_PerPenerbanganTerlambat,Persen_DariTotalMenit
+Republic Airways,7087,LateAircraft,222746.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),31.4,35.2
+Southwest Airlines,37835,LateAircraft,1097517.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),29.0,51.6
+Frontier Airlines,6909,LateAircraft,327282.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),47.4,54.8
+JetBlue Airways,7888,LateAircraft,320036.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),40.6,45.0
+United Airlines,19252,LateAircraft,580668.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),30.2,36.2
+Delta Air Lines,23649,LateAircraft,574314.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),24.3,31.3
+American Airlines,28650,LateAircraft,1403448.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),49.0,51.6
+SkyWest Airlines,18058,LateAircraft,372465.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),20.6,24.0
+Envoy Air,5497,LateAircraft,180784.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),32.9,42.5
+Allegiant Air,4057,LateAircraft,154897.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),38.2,40.2
+Alaska Airlines,7265,LateAircraft,146719.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),20.2,39.1
+PSA Airlines,7286,LateAircraft,364652.0,Pesawat Telat dari Penerbangan Sebelumnya (Late Aircraft),50.0,46.6
+Republic Airways,7087,Carrier,157168.0,Maskapai (Carrier),22.2,24.8
+Southwest Airlines,37835,Carrier,606008.0,Maskapai (Carrier),16.0,28.5
+Frontier Airlines,6909,Carrier,130969.0,Maskapai (Carrier),19.0,21.9
+JetBlue Airways,7888,Carrier,213813.0,Maskapai (Carrier),27.1,30.1
+United Airlines,19252,Carrier,413144.0,Maskapai (Carrier),21.5,25.8
+Delta Air Lines,23649,Carrier,738179.0,Maskapai (Carrier),31.2,40.2
+American Airlines,28650,Carrier,825996.0,Maskapai (Carrier),28.8,30.4
+SkyWest Airlines,18058,Carrier,686594.0,Maskapai (Carrier),38.0,44.3
+Envoy Air,5497,Carrier,104823.0,Maskapai (Carrier),19.1,24.6
+Allegiant Air,4057,Carrier,124347.0,Maskapai (Carrier),30.6,32.3
+Alaska Airlines,7265,Carrier,119263.0,Maskapai (Carrier),16.4,31.8
+PSA Airlines,7286,Carrier,231847.0,Maskapai (Carrier),31.8,29.7
+Republic Airways,7087,NAS,196545.0,Lalu Lintas Udara (NAS),27.7,31.1
+Southwest Airlines,37835,NAS,347032.0,Lalu Lintas Udara (NAS),9.2,16.3
+Frontier Airlines,6909,NAS,115825.0,Lalu Lintas Udara (NAS),16.8,19.4
+JetBlue Airways,7888,NAS,153170.0,Lalu Lintas Udara (NAS),19.4,21.5
+United Airlines,19252,NAS,518722.0,Lalu Lintas Udara (NAS),26.9,32.4
+Delta Air Lines,23649,NAS,433616.0,Lalu Lintas Udara (NAS),18.3,23.6
+American Airlines,28650,NAS,339854.0,Lalu Lintas Udara (NAS),11.9,12.5
+SkyWest Airlines,18058,NAS,294580.0,Lalu Lintas Udara (NAS),16.3,19.0
+Envoy Air,5497,NAS,85793.0,Lalu Lintas Udara (NAS),15.6,20.2
+Allegiant Air,4057,NAS,60880.0,Lalu Lintas Udara (NAS),15.0,15.8
+Alaska Airlines,7265,NAS,92833.0,Lalu Lintas Udara (NAS),12.8,24.7
+PSA Airlines,7286,NAS,100600.0,Lalu Lintas Udara (NAS),13.8,12.9
+Republic Airways,7087,Weather_Security,56443.0,Cuaca & Keamanan,8.0,8.9
+Southwest Airlines,37835,Weather_Security,76959.0,Cuaca & Keamanan,2.0,3.6
+Frontier Airlines,6909,Weather_Security,23362.0,Cuaca & Keamanan,3.4,3.9
+JetBlue Airways,7888,Weather_Security,24353.0,Cuaca & Keamanan,3.1,3.4
+United Airlines,19252,Weather_Security,90490.0,Cuaca & Keamanan,4.7,5.6
+Delta Air Lines,23649,Weather_Security,88889.0,Cuaca & Keamanan,3.8,4.8
+American Airlines,28650,Weather_Security,149742.0,Cuaca & Keamanan,5.2,5.5
+SkyWest Airlines,18058,Weather_Security,195561.0,Cuaca & Keamanan,10.8,12.6
+Envoy Air,5497,Weather_Security,54000.0,Cuaca & Keamanan,9.8,12.7
+Allegiant Air,4057,Weather_Security,45348.0,Cuaca & Keamanan,11.2,11.8
+Alaska Airlines,7265,Weather_Security,16497.0,Cuaca & Keamanan,2.3,4.4
+PSA Airlines,7286,Weather_Security,84594.0,Cuaca & Keamanan,11.6,10.8
