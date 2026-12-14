@@ -88,3 +88,15 @@ flight-dashboard/
         ├── route_delay_summary.csv
         └── state_delay_summary.csv
 ```
+
+## Dashboard
+
+<img width="1362" height="825" alt="image" src="https://github.com/user-attachments/assets/369b0183-c921-4073-8656-96cfe4527ba8" />
+
+<img width="1363" height="760" alt="image" src="https://github.com/user-attachments/assets/4a5888d9-a365-4142-926d-ff4fa92eb28f" />
+
+<img width="1358" height="640" alt="image" src="https://github.com/user-attachments/assets/e9536b34-101c-4910-91bc-9615f32709b8" />
+
+<img width="1362" height="668" alt="image" src="https://github.com/user-attachments/assets/8079f4eb-fcf4-4275-a85d-e36f5b958a81" />
+
+<img width="1358" height="596" alt="image" src="https://github.com/user-attachments/assets/0df7ac5f-827f-4c84-966c-16e0523e6e58" />
